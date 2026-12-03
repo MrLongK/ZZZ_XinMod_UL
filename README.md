@@ -7,14 +7,14 @@
 
 ## 下载
 
-最新发布包在 **`release/`** 目录：点进文件名后在 GitHub 页面右侧点 **Download** 即可，无需登录、无需构建。
+最新发布包在 **Releases** 页面：点仓库右侧的 **Releases** → 选最新版本（标签形如 `v2.14.1`）→ 在 **Assets** 里点 `ZZZ_XinMod_UL_v<版本>.zip` 下载，无需登录、无需构建。
 解压后把整个 `ZZZ_XinMod_UL` 文件夹放进 `7 Days To Die/Mods/`，其中 `plugins` 下的 DLL 另外复制到 `BepInEx/plugins/`（完整步骤见下方「安装」）。
 
 ## 仓库结构
 
 | 路径 | 内容 |
 | --- | --- |
-| `release/ZZZ_XinMod_UL_v<版本>.zip` | 编译打包好的成品包，供直接下载使用（每次构建后自动更新） |
+| GitHub **Releases** 附件 `ZZZ_XinMod_UL_v<版本>.zip` | 编译打包好的成品包，供直接下载使用（每次构建后自动更新；不进 git 历史） |
 | `源码/Source/` | 各功能模块的 C# 源码、XML 补丁、构建脚本 |
 | `源码/Source/README.md` | 开发与维护手册（怎么编译、怎么加新功能） |
 | `README.md` | 本说明 |
