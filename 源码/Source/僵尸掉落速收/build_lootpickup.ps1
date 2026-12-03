@@ -116,3 +116,21 @@ if (Get-Process 7DaysToDie -ErrorAction SilentlyContinue) {
     Copy-Item $stageOut $out -Force
     Write-Host "deployed -> $out"
 }
+
+# ==== GitHub auto-sync hook (5.1 safe, ASCII only) ====
+try {
+    $syncScript = $null
+    $probe = $PSScriptRoot
+    while ($probe -and -not $syncScript) {
+        $direct = Join-Path $probe 'sync_to_github.ps1'
+        if (Test-Path -LiteralPath $direct) { $syncScript = $direct } else {
+            $hit = Get-ChildItem -LiteralPath $probe -Directory -ErrorAction SilentlyContinue |
+                ForEach-Object { Join-Path $_.FullName 'sync_to_github.ps1' } |
+                Where-Object { Test-Path -LiteralPath $_ } |
+                Select-Object -First 1
+            if ($hit) { $syncScript = $hit }
+        }
+        $probe = [System.IO.Path]::GetDirectoryName($probe)
+    }
+    if ($syncScript) { & $syncScript -Quiet }
+} catch { Write-Warning ('github sync skipped: ' + $_.Exception.Message) }

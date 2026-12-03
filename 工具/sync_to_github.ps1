@@ -64,6 +64,12 @@ if ($Version -ne 'unknown') {
     [System.IO.Compression.ZipFile]::CreateFromDirectory($Stage, $ZipPath, 'Optimal', $false)
     Remove-Item -LiteralPath $Stage -Recurse -Force
     Write-Step ('zip -> _tmp/release/ZZZ_XinMod_UL_v' + $Version + '.zip (' + [math]::Round((Get-Item $ZipPath).Length/1MB,2) + ' MB)')
+
+    $hashFile = Join-Path $RepoRoot ('_tmp\_release_hash_' + $Version + '.txt')
+    $Script:ZipHash = (Get-FileHash -LiteralPath $ZipPath -Algorithm SHA256).Hash
+    $prevHash = ''
+    if (Test-Path $hashFile) { $prevHash = (Get-Content -LiteralPath $hashFile -Raw).Trim() }
+    $Script:ReleaseUnchanged = ($prevHash -eq $Script:ZipHash)
 }
 
 # ---------- 3. commit ----------
@@ -95,6 +101,7 @@ try {
 }
 
 # ---------- 5. publish zip as release asset ----------
+if ($ReleaseUnchanged) { Write-Step 'release asset unchanged, upload skipped'; exit 0 }
 if ($NoRelease -or -not $ZipPath -or $Version -eq 'unknown') { exit 0 }
 
 $Token = $env:GH_TOKEN
@@ -134,6 +141,7 @@ foreach ($a in @($rel.assets)) {
 $uploadUrl = ($rel.upload_url -replace '\{.*?\}', '') + '?name=' + [uri]::EscapeDataString($assetName)
 try {
     Invoke-RestMethod -Method Post -Uri $uploadUrl -Headers @{ Authorization = "Bearer $Token"; 'User-Agent' = 'sync_to_github' } -InFile $ZipPath -ContentType 'application/zip' -Proxy $ProxyUrl -ErrorAction Stop | Out-Null
+    Set-Content -LiteralPath $hashFile -Value $Script:ZipHash -Encoding ASCII
     Write-Step ('release asset uploaded ' + $assetName)
 } catch {
     Write-Warning ('sync_to_github: upload asset failed - ' + $_.Exception.Message)

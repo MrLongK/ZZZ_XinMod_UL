@@ -77,3 +77,21 @@ foreach ($t in $Targets) {
 $ah = (Get-FileHash -LiteralPath $Targets[0] -Algorithm SHA256).Hash
 $bh = (Get-FileHash -LiteralPath $Targets[1] -Algorithm SHA256).Hash
 if ($ah -eq $bh) { Write-Host "HASH OK: both deployments identical" } else { Write-Host ("HASH MISMATCH: " + $ah + " vs " + $bh); exit 1 }
+
+# ==== GitHub auto-sync hook (5.1 safe, ASCII only) ====
+try {
+    $syncScript = $null
+    $probe = $PSScriptRoot
+    while ($probe -and -not $syncScript) {
+        $direct = Join-Path $probe 'sync_to_github.ps1'
+        if (Test-Path -LiteralPath $direct) { $syncScript = $direct } else {
+            $hit = Get-ChildItem -LiteralPath $probe -Directory -ErrorAction SilentlyContinue |
+                ForEach-Object { Join-Path $_.FullName 'sync_to_github.ps1' } |
+                Where-Object { Test-Path -LiteralPath $_ } |
+                Select-Object -First 1
+            if ($hit) { $syncScript = $hit }
+        }
+        $probe = [System.IO.Path]::GetDirectoryName($probe)
+    }
+    if ($syncScript) { & $syncScript -Quiet }
+} catch { Write-Warning ('github sync skipped: ' + $_.Exception.Message) }
