@@ -1,0 +1,24 @@
+
+---
+
+## 四、2026-11-15 夜间追加事实（实证）
+
+### 事实 4 · 物品卡数值有两条互斥取值链路：`#d` 只读 `d` 属性，裸名才读 `display_value`
+
+- **`#d` 链路（UL 独有）**：`<display_entry name="#dXxx">` → `UndeadLegacy.utf8.cs:132076` `entry.CustomName[0]=='#'` → `ULM_Items.GetProperty(stack, "dXxx")` → `136590-136622 GetCustomItemPropertyForDisplay`，**只读 `itemClass.Properties.Values["dXxx"]`**；属性不存在 `return 0`（**无 display_value 回退**）。quality=0 也返回 0；值含逗号且 HasQuality 才按 `a0+(a1-a0)/89*(q-1)` 插值 ⇒ 单值只能写一个数。
+- **裸名链路（原版 + UL 都认）**：`name="Xxx"` → `UIDisplayInfoManager.ParseDisplayInfoEntry`（AC:355382）先试 `PassiveEffects` 枚举、失败即原样存 `CustomName` → `XUiM_ItemStack.GetCustomValue` 的 default 分支查 `MinEffectGroup.EffectDisplayValues`（由 `<display_value name=…>` 填充，AC:195765）。
+- **判定口诀**：先看数值写在哪 —— 写在 item/modifier 的 `<property name="d…">` ⇒ entry 用 `#d` + 属性名；写在 effect_group 的 `<display_value name=…>` ⇒ entry 用裸名。写错方向一律显示 0。
+- **本次实例**：6 本附魔书（值在 `d` 属性）用 `#dEntityDamage` 等 ✓；58 颗弹（值在 `display_value`）用裸名 `xinHead` / `dDuration` / `dExEntityDamage` ✓；若写 `#dxinHead` 会去找不存在的属性 `dxinHead` ⇒ 0。
+
+### 事实 5 · 58 颗弹的 13 个 `xinAmmo*` DisplayType 此前在任何 `ui_display.xml` 里都不存在
+
+- 2026-11-15 QA 全量盘点：`Config\items.xml` 66 个 item 中 60 个含数值/特效，**能完整显示数字栏的 0 个**；根因是 58 颗自研子弹的 13 个 `xinAmmo*` DisplayType（Head / Torso / Limb / Shock / Acid / Fire / Dragon / Velocity / Blast / ShockShell / AcidShell / SlugFire / Judgement）在本模组与 UL 的 `ui_display.xml` 里**命中 0** ⇒ 卡面长期一条数字都没有（不是数值错，是根本没有显示定义）。
+- 已补：本模组新增 12 块（`xinAmmoBlast` 由 dev-engineer-3 先行落盘），`<item_display_info` 计数 59 → **71**；entry 名逐类与 `items.xml` 实际 `display_value` 名做集合比对，13/13 完全一致。
+- **复盘点法（可复用）**：`ui_display.xml` 的 `display_type` 集合 vs `items.xml` 每个 item 的 `<property name="DisplayType">` 集合求差集 —— 差集里每一个都是「卡面空白」物品。
+
+### 事实 6 · 从 Agent 工具调用里起的长驻进程会被父进程树清理，日志只留 start 行
+
+- 实证（2026-11-15）：`源码\\Source\控制中心\autodeploy_hub_compass.ps1`（55 行，`:26-30` 每 10 秒 `Get-Process 7DaysToDie`、`:32` 才写 `game exited`）→ `C:\Temp\deploy_hub_compass.log` 只有 `:19` 的 `watchdog started; waiting for 7DaysToDie to exit`（75 B），**无 `game exited` / `DEPLOYED` / `FAILED` / `ABORT`**；游戏退出后 `tasklist` 无任何 powershell/pwsh，两个 `.new` 原样还在、`.dll` 仍是旧件。
+- 排除项：脚本存在、`:19` 写成功（`C:\Temp` 可写、执行策略放行）、`Get-Process 7DaysToDie` 进程名正确 ⇒ **不是路径/权限/进程名问题，是进程被杀**。
+- 规则：长驻任务必须**脱离父进程**（`schtasks` / `wmic process call create` / 独立会话），并**每轮写心跳日志**（否则"死了还是活着"无法从日志判断）；交付里不要承诺"退出时自动换 DLL"，或在会话结束前当场手动落位并核对 md5。
+- 旁证（避免误判）：模组 `_backup\` 里 4 个 `02-001_Hub.dll.bak_2026…`（00:21–00:24）来自 `build_hub.ps1:107-108` 的**构建期备份**，不是守护写的（守护的 backup 在 `:42-45` 且必然伴随 `DEPLOYED` 行）。

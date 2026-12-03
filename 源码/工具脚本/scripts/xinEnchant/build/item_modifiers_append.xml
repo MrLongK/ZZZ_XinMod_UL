@@ -1,0 +1,708 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+	<!-- ===== xinEnchantMods：47 种近战附魔书（UL 原生配件）===== -->
+	<append xpath="/item_modifiers">
+	<!-- 01 锋利 Sharpness -->
+	<item_modifier name="xinMod_Ench_Sharp" installable_tags="melee" modifier_tags="xinEnchGrpA,xinEnchSharp" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookRed"/>
+		<property name="DescriptionKey" value="xinMod_Ench_SharpDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.06,0.3" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 02 亡灵杀手 Undead Slayer -->
+	<item_modifier name="xinMod_Ench_UndeadSlayer" installable_tags="melee" modifier_tags="xinEnchGrpA,xinEnchUndeadSlayer" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookRed"/>
+		<property name="DescriptionKey" value="xinMod_Ench_UndeadSlayerDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.02,0.1" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="35"/>
+			<requirement name="EntityTagCompare" target="other" tags="zombie"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="xin_debuff_vuln_zombie"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 03 节肢杀手 Beast Slayer -->
+	<item_modifier name="xinMod_Ench_BeastSlayer" installable_tags="melee" modifier_tags="xinEnchGrpA,xinEnchBeastSlayer" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookRed"/>
+		<property name="DescriptionKey" value="xinMod_Ench_BeastSlayerDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.02,0.1" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="35"/>
+			<requirement name="EntityTagCompare" target="other" tags="animal"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="xin_debuff_vuln_animal"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 04 巨人杀手 Giant Slayer -->
+	<item_modifier name="xinMod_Ench_GiantSlayer" installable_tags="melee" modifier_tags="xinEnchGrpA,xinEnchGiantSlayer" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookRed"/>
+		<property name="DescriptionKey" value="xinMod_Ench_GiantSlayerDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.02,0.08" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="30"/>
+			<requirement name="EntityTagCompare" target="other" tags="radiated"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="xin_debuff_vuln_giant"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 05 屠龙 Dragonslayer -->
+	<item_modifier name="xinMod_Ench_Dragonslayer" installable_tags="melee" modifier_tags="xinEnchGrpA,xinEnchDragonslayer" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookRed"/>
+		<property name="DescriptionKey" value="xinMod_Ench_DragonslayerDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.02,0.06" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="35"/>
+			<requirement name="EntityTagCompare" target="other" tags="boss"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="xin_debuff_vuln_boss"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 06 破甲 Armor Piercing -->
+	<item_modifier name="xinMod_Ench_ArmorPierce" installable_tags="melee" modifier_tags="xinEnchGrpA2,xinEnchArmorPierce" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookRed"/>
+		<property name="DescriptionKey" value="xinMod_Ench_ArmorPierceDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="TargetArmor" operation="perc_add" value="-0.05,-0.2" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 07 密度 Density -->
+	<item_modifier name="xinMod_Ench_Density" installable_tags="melee" modifier_tags="xinEnchDensity" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookRed"/>
+		<property name="DescriptionKey" value="xinMod_Ench_DensityDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.05,0.15" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 08 重击 Heavy Blow -->
+	<item_modifier name="xinMod_Ench_HeavyBlow" installable_tags="melee" modifier_tags="xinEnchHeavyBlow" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookRed"/>
+		<property name="DescriptionKey" value="xinMod_Ench_HeavyBlowDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.06,0.21" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 09 处决 Execute -->
+	<item_modifier name="xinMod_Ench_Execute" installable_tags="melee" modifier_tags="xinEnchExecute" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookRed"/>
+		<property name="DescriptionKey" value="xinMod_Ench_ExecuteDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.02,0.08" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="25"/>
+			<requirement name="StatComparePercCurrentToMax" target="other" stat="Health" operation="LTE" value="0.25"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="xin_debuff_execute"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 10 完美打击 Perfect Strike -->
+	<item_modifier name="xinMod_Ench_PerfectStrike" installable_tags="melee" modifier_tags="xinEnchPerfectStrike" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookRed"/>
+		<property name="DescriptionKey" value="xinMod_Ench_PerfectStrikeDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.05,0.15" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 11 火焰附加 Fire Aspect -->
+	<item_modifier name="xinMod_Ench_FireAspect" installable_tags="melee" modifier_tags="xinEnchGrpFire,xinEnchFireAspect" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookOrange"/>
+		<property name="DescriptionKey" value="xinMod_Ench_FireAspectDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.03,0.18" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="40"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffBurningElement"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 12 冰霜附加 Frost Aspect -->
+	<item_modifier name="xinMod_Ench_FrostAspect" installable_tags="melee" modifier_tags="xinEnchGrpFrost,xinEnchFrostAspect" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookOrange"/>
+		<property name="DescriptionKey" value="xinMod_Ench_FrostAspectDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.02,0.08" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="30"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffInjurySlow"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 13 毒刃 Poison Blade -->
+	<item_modifier name="xinMod_Ench_PoisonBlade" installable_tags="melee" modifier_tags="xinEnchGrpPoison,xinEnchPoisonBlade" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookOrange"/>
+		<property name="DescriptionKey" value="xinMod_Ench_PoisonBladeDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.02,0.1" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="35"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="xin_debuff_poison"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 14 出血 Bleed -->
+	<item_modifier name="xinMod_Ench_Bleed" installable_tags="melee" modifier_tags="xinEnchGrpBleed,xinEnchBleed" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookOrange"/>
+		<property name="DescriptionKey" value="xinMod_Ench_BleedDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.02,0.1" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="40"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffInjuryBleedingOne"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 15 雷击 Lightning -->
+	<item_modifier name="xinMod_Ench_Lightning" installable_tags="melee" modifier_tags="xinEnchGrpLightning,xinEnchLightning" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookOrange"/>
+		<property name="DescriptionKey" value="xinMod_Ench_LightningDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.02,0.1" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="25"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffShocked"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 16 汲血 Blood Drinker -->
+	<item_modifier name="xinMod_Ench_BloodDrinker" installable_tags="melee" modifier_tags="xinEnchBloodDrinker" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookOrange"/>
+		<property name="DescriptionKey" value="xinMod_Ench_BloodDrinkerDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="HealthSteal" operation="perc_add" value="0.02,0.06" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 17 吸魔 Mana Drinker -->
+	<item_modifier name="xinMod_Ench_ManaDrinker" installable_tags="melee" modifier_tags="xinEnchManaDrinker" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookOrange"/>
+		<property name="DescriptionKey" value="xinMod_Ench_ManaDrinkerDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="StaminaChangeOT" operation="perc_add" value="0.05,0.15" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 18 击退 Knockback -->
+	<item_modifier name="xinMod_Ench_Knockback" installable_tags="melee" modifier_tags="xinEnchKnockback" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookYellow"/>
+		<property name="DescriptionKey" value="xinMod_Ench_KnockbackDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.02,0.06" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="35"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffInjuryKnockdown01"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 19 眩晕 Stun -->
+	<item_modifier name="xinMod_Ench_Stun" installable_tags="melee" modifier_tags="xinEnchStun" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookYellow"/>
+		<property name="DescriptionKey" value="xinMod_Ench_StunDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.02,0.08" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="25"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffInjuryStunned02"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 20 致残 Cripple -->
+	<item_modifier name="xinMod_Ench_Cripple" installable_tags="melee" modifier_tags="xinEnchCripple" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookYellow"/>
+		<property name="DescriptionKey" value="xinMod_Ench_CrippleDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.02,0.06" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="30"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffBatterUpSlowDown"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 21 缴械 Disarm -->
+	<item_modifier name="xinMod_Ench_Disarm" installable_tags="melee" modifier_tags="xinEnchDisarm" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookYellow"/>
+		<property name="DescriptionKey" value="xinMod_Ench_DisarmDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.02,0.04" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="20"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffInjuryKnockdown02"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 22 抢夺 Looting -->
+	<item_modifier name="xinMod_Ench_Loot" installable_tags="melee" modifier_tags="xinEnchGrpC,xinEnchLoot" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookGreen"/>
+		<property name="DescriptionKey" value="xinMod_Ench_LootDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="LootQuantity" operation="perc_add" value="0.1,0.3" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 23 耐久 Durability -->
+	<item_modifier name="xinMod_Ench_Durability" installable_tags="melee" modifier_tags="xinEnchGrpD,xinEnchDurability" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookGreen"/>
+		<property name="DescriptionKey" value="xinMod_Ench_DurabilityDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="DegradationPerUse" operation="perc_add" value="-0.15,-0.45" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 24 经验修补 XP Repair -->
+	<item_modifier name="xinMod_Ench_XPRepair" installable_tags="melee" modifier_tags="xinEnchGrpD,xinEnchXPRepair" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookGreen"/>
+		<property name="DescriptionKey" value="xinMod_Ench_XPRepairDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="PlayerExpGain" operation="perc_add" value="0.05,0.1" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 25 清道夫 Scavenger -->
+	<item_modifier name="xinMod_Ench_Scavenger" installable_tags="melee" modifier_tags="xinEnchGrpC,xinEnchScavenger" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookGreen"/>
+		<property name="DescriptionKey" value="xinMod_Ench_ScavengerDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="LootDropProb" operation="perc_add" value="0.1,0.3" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 26 荒野学识 Wild Lore -->
+	<item_modifier name="xinMod_Ench_WildLore" installable_tags="melee" modifier_tags="xinEnchGrpC,xinEnchWildLore" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookGreen"/>
+		<property name="DescriptionKey" value="xinMod_Ench_WildLoreDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="HarvestCount" operation="perc_add" value="0.1,0.3" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 27 不朽 Immortal -->
+	<item_modifier name="xinMod_Ench_Immortal" installable_tags="melee" modifier_tags="xinEnchGrpD,xinEnchImmortal" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookGreen"/>
+		<property name="DescriptionKey" value="xinMod_Ench_ImmortalDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="DegradationPerUse" operation="perc_add" value="-0.5"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 28 轻盈 Lightweight -->
+	<item_modifier name="xinMod_Ench_Lightweight" installable_tags="melee" modifier_tags="xinEnchLightweight" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookCyan"/>
+		<property name="DescriptionKey" value="xinMod_Ench_LightweightDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="StaminaLoss" operation="perc_add" value="-0.15,-0.45" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 29 迅捷 Swiftness -->
+	<item_modifier name="xinMod_Ench_Swift" installable_tags="melee" modifier_tags="xinEnchSwift" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookCyan"/>
+		<property name="DescriptionKey" value="xinMod_Ench_SwiftDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="AttacksPerMinute" operation="perc_add" value="0.05,0.15" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 30 巨力 Might -->
+	<item_modifier name="xinMod_Ench_Might" installable_tags="melee" modifier_tags="xinEnchMight" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookCyan"/>
+		<property name="DescriptionKey" value="xinMod_Ench_MightDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="BlockDamage" operation="perc_add" value="0.1,0.3" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 31 灵巧 Nimbleness -->
+	<item_modifier name="xinMod_Ench_Nimble" installable_tags="melee" modifier_tags="xinEnchNimble" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookCyan"/>
+		<property name="DescriptionKey" value="xinMod_Ench_NimbleDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="Mobility" operation="perc_add" value="0.05,0.1" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 32 连击 Combo -->
+	<item_modifier name="xinMod_Ench_Combo" installable_tags="melee" modifier_tags="xinEnchCombo" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookBlue"/>
+		<property name="DescriptionKey" value="xinMod_Ench_ComboDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.04,0.16" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 33 蓄力 Charge -->
+	<item_modifier name="xinMod_Ench_Charge" installable_tags="melee" modifier_tags="xinEnchCharge" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookBlue"/>
+		<property name="DescriptionKey" value="xinMod_Ench_ChargeDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.04,0.12" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 34 狂战 Berserk -->
+	<item_modifier name="xinMod_Ench_Berserk" installable_tags="melee" modifier_tags="xinEnchBerserk" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookBlue"/>
+		<property name="DescriptionKey" value="xinMod_Ench_BerserkDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<requirement name="StatComparePercCurrentToMax" target="self" stat="Health" operation="LTE" value="0.40"/>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.08,0.28" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 35 猛攻 Onslaught -->
+	<item_modifier name="xinMod_Ench_Onslaught" installable_tags="melee" modifier_tags="xinEnchOnslaught" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookBlue"/>
+		<property name="DescriptionKey" value="xinMod_Ench_OnslaughtDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.03,0.09" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<triggered_effect trigger="onSelfKilledOther" action="AddBuff" target="self" buff="xin_buff_onslaught"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 36 回响 Echo -->
+	<item_modifier name="xinMod_Ench_Echo" installable_tags="melee" modifier_tags="xinEnchEcho" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookBlue"/>
+		<property name="DescriptionKey" value="xinMod_Ench_EchoDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.05,0.125" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 37 处刑者之息 Executioner Breath -->
+	<item_modifier name="xinMod_Ench_ExecutionerBreath" installable_tags="melee" modifier_tags="xinEnchExecutionerBreath" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookBlue"/>
+		<property name="DescriptionKey" value="xinMod_Ench_ExecutionerBreathDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.02"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<triggered_effect trigger="onSelfKilledOther" action="AddBuff" target="self" buff="xin_buff_stamina_refill"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 38 灵魂收割 Soul Harvest -->
+	<item_modifier name="xinMod_Ench_SoulHarvest" installable_tags="melee" modifier_tags="xinEnchSoulHarvest" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookBlue"/>
+		<property name="DescriptionKey" value="xinMod_Ench_SoulHarvestDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.03,0.12" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<triggered_effect trigger="onSelfKilledOther" action="AddBuff" target="self" buff="xin_buff_soulharvest"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 39 夜行者 Night Walker -->
+	<item_modifier name="xinMod_Ench_NightWalker" installable_tags="melee" modifier_tags="xinEnchGrpE,xinEnchNightWalker" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookPurple"/>
+		<property name="DescriptionKey" value="xinMod_Ench_NightWalkerDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<requirement name="IsNight"/>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.05,0.15" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 40 血月狂热 Blood Moon Frenzy -->
+	<item_modifier name="xinMod_Ench_BloodMoon" installable_tags="melee" modifier_tags="xinEnchGrpE,xinEnchBloodMoon" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookPurple"/>
+		<property name="DescriptionKey" value="xinMod_Ench_BloodMoonDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<requirement name="IsNight"/>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.07,0.21" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 41 晨曦 Dawn -->
+	<item_modifier name="xinMod_Ench_Dawn" installable_tags="melee" modifier_tags="xinEnchGrpE,xinEnchDawn" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookPurple"/>
+		<property name="DescriptionKey" value="xinMod_Ench_DawnDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<requirement name="TimeOfDay" operation="GTE" value="600"/>
+			<requirement name="TimeOfDay" operation="LTE" value="1800"/>
+			<passive_effect name="Mobility" operation="perc_add" value="0.05,0.125" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 42 地狱灌注 Hell Infusion -->
+	<item_modifier name="xinMod_Ench_HellInfusion" installable_tags="melee" modifier_tags="xinEnchGrpE,xinEnchHellInfusion" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookPurple"/>
+		<property name="DescriptionKey" value="xinMod_Ench_HellInfusionDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.04,0.12" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="30"/>
+			<triggered_effect trigger="onSelfAttackedOther" action="AddBuff" target="other" buff="buffBurningElement"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 43 雨水洗礼 Rain Baptism -->
+	<item_modifier name="xinMod_Ench_RainBaptism" installable_tags="melee" modifier_tags="xinEnchGrpE,xinEnchRainBaptism" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookPurple"/>
+		<property name="DescriptionKey" value="xinMod_Ench_RainBaptismDesc"/>
+		<property name="EconomicValue" value="600"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<requirement name="IsIndoors" invert="true"/>
+			<passive_effect name="AttacksPerMinute" operation="perc_add" value="0.05,0.125" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 44 荆棘 Thorns -->
+	<item_modifier name="xinMod_Ench_Thorns" installable_tags="melee" modifier_tags="xinEnchThorns" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookWhite"/>
+		<property name="DescriptionKey" value="xinMod_Ench_ThornsDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="PhysicalDamageResist" operation="perc_add" value="0.02,0.08" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="30"/>
+			<triggered_effect trigger="onOtherDamagedSelf" action="AddBuff" target="other" buff="buffInjuryBleedingOne"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 45 寒霜之刺 Frost Spike -->
+	<item_modifier name="xinMod_Ench_FrostSpike" installable_tags="melee" modifier_tags="xinEnchFrostSpike" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookWhite"/>
+		<property name="DescriptionKey" value="xinMod_Ench_FrostSpikeDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="PhysicalDamageResist" operation="perc_add" value="0.02,0.06" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="30"/>
+			<triggered_effect trigger="onOtherDamagedSelf" action="AddBuff" target="other" buff="buffInjurySlow"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 46 回弹 Rebound -->
+	<item_modifier name="xinMod_Ench_Rebound" installable_tags="melee" modifier_tags="xinEnchRebound" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookWhite"/>
+		<property name="DescriptionKey" value="xinMod_Ench_ReboundDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="PhysicalDamageResist" operation="perc_add" value="0.02,0.06" tier="1,90"/>
+		</effect_group>
+		<effect_group tiered="false">
+			<requirement name="RandomRoll" seed_type="Random" target="self" min_max="0,100" operation="LTE" value="25"/>
+			<triggered_effect trigger="onOtherDamagedSelf" action="AddBuff" target="other" buff="buffInjuryKnockdown01"/>
+		</effect_group>
+	</item_modifier>
+
+	<!-- 47 守势 Guard -->
+	<item_modifier name="xinMod_Ench_Guard" installable_tags="melee" modifier_tags="xinEnchGuard" blocked_tags="noMods,tool,ranged,gun,armor,parts,admin,zombieHand" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="xinEnchBookWhite"/>
+		<property name="DescriptionKey" value="xinMod_Ench_GuardDesc"/>
+		<property name="EconomicValue" value="500"/>
+		<property name="MaxModsAllowed" value="1"/>
+		<property name="TraderStageTemplate" value="modsTier2"/>
+		<effect_group>
+			<passive_effect name="PhysicalDamageResist" operation="perc_add" value="0.04,0.12" tier="1,90"/>
+		</effect_group>
+	</item_modifier>
+	</append>
+</configs>

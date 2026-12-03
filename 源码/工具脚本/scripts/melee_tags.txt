@@ -1,0 +1,168 @@
+原版物品 = 1380 ；合并后 = 1776 ；melee* = 108
+
+=== A. Tags 仍为空（继承链走完也没拿到）: 0 ===
+
+=== B. 含 melee 标签 / 可装 melee 类配件: 86 ===
+  meleeHandAnimalBear                            blunt,melee,light,perkFlurryOfFortitude
+  meleeHandAnimalBeeSwarm                        blunt,melee,light,perkFlurryOfFortitude
+  meleeHandAnimalCoyote                          blunt,melee,light,perkFlurryOfFortitude
+  meleeHandAnimalDireWolf                        blunt,melee,light,perkFlurryOfFortitude
+  meleeHandAnimalInsectSwarm                     blunt,melee,light,perkFlurryOfFortitude
+  meleeHandAnimalLittleBear                      blunt,melee,light,perkFlurryOfFortitude
+  meleeHandAnimalMountainLion                    blunt,melee,light,perkFlurryOfFortitude
+  meleeHandAnimalSnake                           blunt,melee,light,perkFlurryOfFortitude
+  meleeHandAnimalWolf                            blunt,melee,light,perkFlurryOfFortitude
+  meleeHandAnimalZombieBear                      blunt,melee,light,perkFlurryOfFortitude
+  meleeHandAnimalZombieDog                       blunt,melee,light,perkFlurryOfFortitude
+  meleeHandAnimalZombieVulture                   blunt,melee,light,perkFlurryOfFortitude
+  meleeHandAnimalZombieVultureRadiated           blunt,melee,light,perkFlurryOfFortitude
+  meleeHandBossGrace                             blunt,melee,light,perkFlurryOfFortitude
+  meleeHandMaster                                blunt,melee,light,perkFlurryOfFortitude
+  meleeHandPlayer                                blunt,melee,grunting,light,perkFlurryOfFortitude,attFortitude,perkBrawler
+  meleeHandZombie02                              blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombie02Feral                         blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieBoar                            blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieBurning                         blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieBurningCrawler                  blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieBurningFeral                    blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieChuck                           blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieChuckCharged                    blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieChuckFeral                      blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieChuckInfernal                   blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieCop                             blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieCopFeral                        blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieCopRadiated                     blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieDemolition                      blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieHazMat                          blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieHazMatFeral                     blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombiePartyGirl                       blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombiePartyGirlFeral                  blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieRancher                         blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieRancherCharged                  blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieRancherFeral                    blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieRancherInfernal                 blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieStrong                          blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieStrongFeral                     blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieTest                            blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieWorker                          blunt,melee,light,perkFlurryOfFortitude
+  meleeHandZombieWorkerFeral                     blunt,melee,light,perkFlurryOfFortitude
+  meleeHandzombieMutated                         blunt,melee,light,perkFlurryOfFortitude
+  meleeHandzombieMutatedCharged                  blunt,melee,light,perkFlurryOfFortitude
+  meleeHandzombieMutatedFeral                    blunt,melee,light,perkFlurryOfFortitude
+  meleeHandzombieMutatedInfernal                 blunt,melee,light,perkFlurryOfFortitude
+  meleeHandzombieMutatedRadiated                 blunt,melee,light,perkFlurryOfFortitude
+  meleeToolAxeT1IronFireaxe                      melee,toolAxe,tool,axe,toolButcher,grunting,medium,longShaft,perkTheHuntsman
+  meleeToolAxeT2SteelAxe                         melee,tool,axe,toolAxe,toolButcher,grunting,medium,longShaft,perkTheHuntsman
+  meleeToolAxeT3Chainsaw                         tool,melee,weapon,chainsaw,toolAxe,toolSaw,toolButcher,motorTool,heavy
+  meleeToolFlashlight02                          tool,melee,blunt,grunting,light,noMods,hasCharges,interruptible,meleeToolFlashlight02
+  meleeToolHammerOfGodAdmin                      melee,light,tool,attStrength,perkMiner69r,perkMotherLode,admin,noMods
+  meleeToolPickT1IronPickaxe                     melee,tool,pickaxe,grunting,medium,longShaft,miningTool
+  meleeToolPickT2SteelPickaxe                    melee,tool,pickaxe,grunting,medium,longShaft,miningTool
+  meleeToolPickT3Auger                           melee,tool,shovel,heavy,motorTool
+  meleeToolRepairT0StoneAxe                      melee,tool,axe,toolAxe,toolButcher,grunting,medium,longShaft,perkTheHuntsman
+  meleeToolRepairT0TazasStoneAxe                 melee,toolAxe,tool,axe,light,longShaft,tazas,perkTheHuntsman,toolButcher
+  meleeToolRepairT1ClawHammer                    melee,tool,repairTool,light
+  meleeToolSalvageT1Wrench                       tool,melee,blunt,light,salvageTool
+  meleeToolSalvageT2Ratchet                      tool,melee,blunt,light,salvageTool
+  meleeToolSalvageT3ImpactDriver                 tool,melee,blunt,light,salvageTool,canHaveCosmetic
+  meleeToolSalvageWrenchAdmin                    blunt,melee,grunting,light,tool,attPerception,perkSalvageOperations,admin,noMods
+  meleeToolShovelT0StoneShovel                   melee,tool,shovel,grunting,medium,longShaft
+  meleeToolShovelT1IronShovel                    melee,tool,shovel,grunting,medium,longShaft
+  meleeToolShovelT2SteelShovel                   melee,tool,shovel,grunting,medium,longShaft
+  meleeToolTorch                                 tool,weapon,melee,blunt,heldTorch,noMods
+  meleeWpnBatonT0PipeBaton                       weapon,melee,blunt,baton,grunting,light,noStunEffect,perkElectrocutioner
+  meleeWpnBatonT2StunBaton                       weapon,melee,blunt,baton,grunting,light,perkElectrocutioner,energyWeapon,meleeWpnBatonT2StunBaton,hasCharges
+  meleeWpnBladeT0BoneKnife                       weapon,melee,blade,knife,grunting,light,perkDeepCuts,perkTheHuntsman,toolButcher
+  meleeWpnBladeT1CandyKnife                      weapon,melee,blade,knife,grunting,light,perkDeepCuts,perkTheHuntsman,toolButcher
+  meleeWpnBladeT1HuntingKnife                    weapon,melee,blade,knife,grunting,light,perkDeepCuts,perkTheHuntsman,toolButcher,canHaveCosmetic
+  meleeWpnBladeT3Machete                         weapon,melee,blade,machete,grunting,light,longShaft,perkDeepCuts,perkTheHuntsman,toolButcher
+  meleeWpnClubT0WoodenClub                       weapon,melee,blunt,club,grunting,light,longShaft
+  meleeWpnClubT1BaseballBat                      weapon,melee,blunt,club,grunting,light,longShaft
+  meleeWpnClubT1CandyClub                        weapon,melee,blunt,club,grunting,light,longShaft
+  meleeWpnClubT3SteelClub                        weapon,melee,blunt,club,grunting,light,longShaft
+  meleeWpnKnucklesT0LeatherKnuckles              weapon,melee,blunt,knuckles,grunting,light
+  meleeWpnKnucklesT1IronKnuckles                 weapon,melee,blunt,knuckles,grunting,light
+  meleeWpnKnucklesT3SteelKnuckles                weapon,melee,blunt,knuckles,grunting,light
+  meleeWpnSledgeT0StoneSledgehammer              weapon,melee,blunt,sledge,grunting,heavy,longShaft
+  meleeWpnSledgeT1IronSledgehammer               weapon,melee,blunt,sledge,grunting,heavy,longShaft
+  meleeWpnSledgeT3SteelSledgehammer              weapon,melee,blunt,sledge,grunting,heavy,longShaft
+  meleeWpnSpearT0StoneSpear                      weapon,melee,polearm,spear,grunting,medium,longShaft
+  meleeWpnSpearT1IronSpear                       weapon,melee,polearm,spear,grunting,medium,longShaft
+  meleeWpnSpearT3SteelSpear                      weapon,melee,polearm,spear,grunting,medium,longShaft
+
+=== C. melee* 但不含 melee（工具/零件/生化手，装不上）: 22 ===
+  [工具] meleeToolBlockReplaceTool                tool,noMods
+  [工具] meleeToolPaintTool                       tool,noMods
+  [工具] meleeToolPaintToolAdmin                  admin,noMods
+  [工具] meleeToolRepairT3Nailgun                 tool,ranged,pistol,nailgun,repairTool,noMods
+  [工具] meleeToolWireTool                        tool,noMods
+  [其它] meleeHandZombie01                        zombieHand
+  [其它] meleeHandZombieBalancingDummy            zombieHand
+  [其它] meleeHandZombieBurningCharged            zombieHand
+  [其它] meleeHandZombieBurningInfernal           zombieHand
+  [其它] meleeHandZombieCharged                   zombieHand
+  [其它] meleeHandZombieFeral                     zombieHand
+  [其它] meleeHandZombieInfernal                  zombieHand
+  [其它] meleeHandZombieShort                     zombieHand
+  [其它] meleeHandZombieShortFeral                zombieHand
+  [其它] meleeToolAllSteelParts                   parts,harvestingSkill,repairingSkill,salvagingSkill
+  [其它] meleeToolAxeT3ChainsawParts              parts,harvestingSkill,repairingSkill,salvagingSkill
+  [其它] meleeWpnBatonT2StunBatonParts            parts,roboticsSkill
+  [其它] meleeWpnBladeT3MacheteParts              parts,bladeSkill
+  [其它] meleeWpnClubT3SteelClubParts             parts,clubSkill
+  [其它] meleeWpnKnucklesT3SteelKnucklesParts     parts,knuckleSkill,craftingKnuckles
+  [其它] meleeWpnSledgeT3SteelSledgehammerParts   parts,sledgeSkill
+  [其它] meleeWpnSpearT3SteelSpearParts           parts,spearSkill
+
+=== D. 近战武器 Tags 词频（共 51 个标签）===
+  melee                    86
+  light                    69
+  blunt                    66
+  perkFlurryOfFortitude    48
+  grunting                 30
+  weapon                   21
+  longShaft                20
+  tool                     19
+  medium                   11
+  toolButcher              9
+  perkTheHuntsman          8
+  toolAxe                  5
+  heavy                    5
+  axe                      4
+  noMods                   4
+  shovel                   4
+  blade                    4
+  perkDeepCuts             4
+  club                     4
+  salvageTool              3
+  knife                    3
+  knuckles                 3
+  sledge                   3
+  polearm                  3
+  spear                    3
+  motorTool                2
+  hasCharges               2
+  admin                    2
+  pickaxe                  2
+  miningTool               2
+  canHaveCosmetic          2
+  baton                    2
+  perkElectrocutioner      2
+  attFortitude             1
+  perkBrawler              1
+  chainsaw                 1
+  toolSaw                  1
+  interruptible            1
+  meleeToolFlashlight02    1
+  attStrength              1
+  perkMiner69r             1
+  perkMotherLode           1
+  tazas                    1
+  repairTool               1
+  attPerception            1
+  perkSalvageOperations    1
+  heldTorch                1
+  noStunEffect             1
+  energyWeapon             1
+  meleeWpnBatonT2StunBaton 1
+  machete                  1

@@ -1,0 +1,28 @@
+Key,File,Type,UsedInMainMenu,NoTranslate,english,schinese
+ulmWaystone,items,Item,,,Waystone,传送石碑
+ulmWaystoneDesc,items,Item,,,A carved stone humming with power. Place it, press E, and name it. Every named waystone joins your teleport network.,刻满符文的石碑，内部嗡鸣着能量。放下后按 E 打开传送菜单，给它起个名字，它就会加入你的传送网络。
+ulmWaystonePlace,blocks,Block,,,Waystone,传送石碑
+ulmWaystoneUse,blocks,Block,,,Press E to open the waystone network,按 E 打开传送网络
+ulmWaystoneTake,xui,Button,,,Take the waystone back,拿起石碑
+ulmRecallCharm,items,Item,,,Recall Potion,回城药水
+ulmRecallCharmDesc,items,Item,,,A purple draught brewed from murky water and waystone dust. Hold it and use it like a drink to travel at once to the stone you marked as home. The potion is consumed the moment you arrive.,用浑浊的水与石碑粉末调成的紫色药剂。拿在手上像喝水一样按左键使用，就能立刻回到你设为家的那座石碑。抵达的那一刻药水就喝完了。
+ulmWaystoneTitle,xui,Window,,,Waystone Network,传送网络
+ulmWaystoneCurrent,xui,Window,,,This waystone,当前石碑
+ulmWaystoneHere,xui,Label,,,You are at,当前位于
+ulmWaystoneCount,xui,Label,,,Registered,已注册
+ulmWaystoneGo,xui,Button,,,Teleport,传送
+ulmWaystoneHome,xui,Button,,,Set home,设为家
+ulmWaystoneHomeSet,xui,Label,,,Home updated. The recall potion now returns here.,已将此处设为家。回城药水现在会送你到这里。
+ulmWaystoneName,xui,Button,,,Name this stone,命名此石碑
+ulmWaystoneSetName,xui,Button,,,Name,命名
+ulmWaystoneClose,xui,Button,,,Close,关闭
+ulmWaystoneNameHint,xui,Label,,,Type a name below, then press Name. The same stone can be renamed any time.,在下面的输入框里写名字，再点「命名」。同一座石碑随时可以改名。
+ulmWaystoneHint,xui,Label,,,Left-click a button, or press Esc to close.,用鼠标左键点按钮，或按 Esc 关闭。
+ulmWaystoneEmpty,xui,Label,,,No waystones in the network yet. Name this one to begin.,网络中还没有石碑。给脚下这一座命名就能开始。
+ulmWaystoneDelete,xui,Button,,,Remove from network,移出网络
+ulmWaystoneGone,xui,Label,,,That waystone is gone - removed from the network.,那座石碑已经不在了，已从网络中移除。
+ulmWaystoneHomeMark,xui,Label,,,HOME,家
+ulmWaystoneNoHome,xui,Label,,,Home: not set (click Set home on a stone),家：未设置（点某座石碑的「设为家」）
+ulmWaystonePage,xui,Label,,,Page %1 / %2,第 %1 / %2 页
+ulmWaystonePrev,xui,Button,,,Prev,上一页
+ulmWaystoneNext,xui,Button,,,Next,下一页

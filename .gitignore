@@ -1,0 +1,33 @@
+# ===== 绝不入库：游戏本体资料与反编译产物（约 26GB）=====
+/其他文件/
+
+# ===== 工作区私有文档与运行态 =====
+/规范/
+/AGENTS.md
+/.dsh/
+
+# ===== 缓存、备份、临时 =====
+/_tmp/
+/_backup/
+/源码/Source/DecompileCache/
+/源码/Source/_decomp/
+/源码/Source/_tmp/
+/源码/Source/_disabled_v101/
+**/backups/
+**/_backup/
+**/_tmp/
+
+# ===== 构建/部署中间物 =====
+**/*.new
+**/*.bak
+**/*.bak_*
+**/*.log
+**/*.v271_hold_*
+**/*.tmp
+
+# ===== 系统 =====
+Thumbs.db
+.DS_Store
+
+# ===== release zip goes to GitHub Releases, not the repo =====
+/release/

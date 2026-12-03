@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<configs>
+
+	<append xpath="/items">
+
+		<!-- ============================================================
+		     传送石碑（可放置物品）
+		     继承 ulmResourceMaster 拿到基础物品定义，
+		     Action1 用 PlaceAsBlock 让它能像篝火一样放到地上。
+
+		     ★ v1.3.0：方块名加了 Place 后缀
+		     早先方块与物品同名（石碑与回城符都叫 ulmWaystone / ulmRecallCharm），
+		     创造模式背包里就会同时出现「方块条目」和「物品条目」两行，
+		     图标一模一样，看起来像每种复制了一份。
+		     现在方块改名为 ulmWaystonePlace
+		     （跟 ZZ_更多高价值物品重制版 那套「XX放置」方块同一命名习惯），
+		     物品保持原名，配方产出也就不会有歧义。
+		     回城符的方块在 v1.4.0 已整个删除，它不再是放置物。
+		     ============================================================ -->
+		<item name="ulmWaystone">
+			<property name="Extends" value="ulmResourceMaster" />
+			<property name="CreativeMode" value="Player" />
+			<property name="Material" value="matStone" />
+			<property name="EconomicValue" value="8000" />
+			<property name="CarryWeight" value="20" />
+			<property name="Group" value="Building,Basics,Items" />
+			<property name="DescriptionKey" value="ulmWaystoneDesc" />
+			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab" />
+
+			<!-- 图标双保险：方块定义里已带 CustomIcon，物品这边再写一遍，
+			     确保背包 / 快捷栏 / 商人界面都取到墓碑图标并染成金色。
+			     不写的话，游戏会按物品名去 Data\ItemIcons 找 ulmWaystone.png，
+			     而该文件不存在，于是图标空白。
+
+			     v2.3.0：图标必须和方块模型同源，否则背包里看到的不是立起来的那块石头。
+			     方块（ulmWaystonePlace）的 Model 是 graveStone01Prefab，所以这里也用
+			     graveStone01。Data\ItemIcons 里逐张比对过：01/02/03/04 是竖立墓碑
+			     （01 是圆顶、底部宽的破损立碑），05~08 是平躺墓板 —— v2.2.0 用的
+			     graveStone08 正是平躺的那一批。FFCC11 是 UL 品质色表第 9 档的金色。 -->
+			<property name="CustomIcon" value="graveStone01" />
+			<property name="CustomIconTint" value="FFCC11" />
+			<property class="Action1">
+				<property name="Class" value="PlaceAsBlock" />
+				<property name="Blockname" value="ulmWaystonePlace" />
+			</property>
+		</item>
+
+		<!-- ============================================================
+		     回城药水（手持道具）：v1.4.0 起像药品一样拿在手上按左键即用
+
+		     ★ 实现链路（每一环都在 ConfigsDump 里找得到原版先例）
+		       · 物品 <effect_group> + onSelfPrimaryActionEnd + AddBuff —— 221 处
+		         （drugPainkillers / buffDrugSteroids 等药品就是这么写的）
+		       · buff onSelfBuffStart + 自定义 MinEventAction —— 见 Config\buffs.xml
+
+		     ★ 为什么用 Class="Eat"
+		     ItemActionEat 只检查 PassiveEffects.DisableItem(枚举值 177) 是否为 0，
+		     并不要求物品带食物属性，所以纯道具也能拿它当通用「使用」动作。
+
+		     ★ 用完即消耗
+		     ItemActionEat 默认 Consume=true，用掉一个少一个，
+		     代价由材料成本承担，因此不需要冷却 buff（v3.2.0 已把冷却 buff 删除）。
+		     ============================================================ -->
+		<item name="ulmRecallCharm">
+			<property name="Extends" value="ulmResourceMaster" />
+			<property name="CreativeMode" value="Player" />
+			<property name="Material" value="matStone" />
+			<property name="EconomicValue" value="2000" />
+			<property name="CarryWeight" value="0.5" />
+			<property name="Group" value="Basics,Items" />
+			<property name="DescriptionKey" value="ulmRecallCharmDesc" />
+			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab" />
+
+			<!-- v3.1.0：手里拿的东西。
+			     以前只写了图标，没有写 Meshfile，所以手上显示的是 ulmResourceMaster
+			     继承来的默认资源模型（一坨麻袋），既不像药水，也没有喝的动作。
+			     这里照抄原版 drinkJarRiverWater 的三件套：
+			       HoldType=3                    —— 玻璃罐的手部姿势
+			       Meshfile=masonJarMurkeyWater  —— 「浑浊的水」的模型本体
+			       Action0/Sound_start           —— 喝水的动作与音效
+			     Delay 从 0.5 提到 2.5，让喝的动作真的看得见（原版是 4 秒）。 -->
+			<property name="HoldType" value="3" />
+			<property name="Meshfile" value="@:Other/Items/Food/masonJarMurkeyWaterPrefab.prefab" />
+			<property name="SoundPickup" value="jars_grab" />
+			<property name="SoundPlace" value="jars_place" />
+
+			<!-- v2.3.0：图标用原版「浑浊的水」，染色成紫 —— UL 品质色表第 7 档是
+			     E559FF，这里取更饱和的紫，在深色背包格上更显眼。 -->
+			<property name="CustomIcon" value="drinkJarRiverWater" />
+			<property name="CustomIconTint" value="CC66FF" />
+
+			<property class="Action0">
+				<property name="Class" value="Eat" />
+				<property name="Delay" value="2.5" />
+				<property name="Sound_start" value="player_drinking" />
+			</property>
+
+			<!-- ItemActionEat::consume 内部会抛 EntityAlive.FireEvent(MinEvent.End, ...)，
+			     这个触发器就挂在那上面 -->
+			<effect_group>
+				<triggered_effect trigger="onSelfPrimaryActionEnd" action="AddBuff" buff="ulmBuffRecallUse" />
+			</effect_group>
+		</item>
+
+	</append>
+
+</configs>

@@ -1,0 +1,13 @@
+
+  <!-- ══════════════════════════════════════════════════════════
+       2026-11-14 · 「超级回收左轮」升级取料白名单覆盖
+       根因：引擎 ItemActionRepair.CanRemoveRequiredResource（AC 反编译 172759-172762）
+             先查武器白名单 allowedUpgradeItems、后查数量；
+             第三方枪 Mods/ZZ_更多高价值物品重制版/Config/items.xml:9100 的白名单里
+             一个 ulm* 材料都没有 ⇒ 玩家背包有 161 个砖也会被拒、界面报「没有黏土砖」。
+       改法：整条属性替换为「UL 钉枪名单（Mods/UndeadLegacy/Config/items.xml:4749 共 38 项）
+             ∪ 原枪独有项（ironDoorDoubleBlockVariantHelper）」= 39 项，一个不落。
+       顺序证据：logs/output_log_client__2026-11-14__23-22-13.txt:249 该第三方模组
+             先于 :308 ZZZ_XinMod_UL 加载 ⇒ 本 set 生效时 item 已存在。
+       只改这一条属性；不动该枪其它属性、不动 loot/recipes、不动 name。 -->
+  <set xpath="/items/item[@name='超级回收左轮']/property[@class='Action1']/property[@name='Allowed_upgrade_items']/@value">resourceWood,resourceClayLump,resourceSnowBall,resourceScrapIron,resourceForgedIron,resourceForgedSteel,resourceConcreteMix,resourceCobblestones,ironDoor1_v1,vaultDoor01,scrapHatch_v1,vaultHatch01,resourceYuccaFibers,resourceCloth,resourceScrapPolymers,resourceNail,ulmResourcePlank,ulmResourceGlass,ulmResourceOreStone,ulmResourceRebarIron,ulmResourceBranch,ulmDoorMetalVariantHelper,ulmResourceForgedTitanium,ulmResourceBrick,cellarDoorDoubleIron,cellarDoorDoubleSteel,shuttersIronBlockVariantHelper,shuttersSteelBlockVariantHelper,vaultDoor01Double,ironHatchBlockVariantHelper,ironDoorBlockVariantHelper,woodShapes:VariantHelper,cobblestoneShapes:VariantHelper,brickShapes:VariantHelper,concreteShapes:VariantHelper,rConcreteShapes:VariantHelper,steelShapes:VariantHelper,titaniumShapes:VariantHelper,ironDoorDoubleBlockVariantHelper</set>

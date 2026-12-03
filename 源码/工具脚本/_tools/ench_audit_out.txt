@@ -1,0 +1,117 @@
+### 台账：28 条
+
+name|installable|blocked|DisplayType|d属性|passive|触发|RandomRoll|描述%
+-|-|-|-|-|-|-|-|-
+Sharp|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchDmg|{"dEntityDamage": "0.1,0.45"}|EntityDamageperc_add=0.1,0.45tier:1,90|-|-|10,45
+UndeadSlayer|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchDmg|{"dEntityDamage": "0.02,0.1"}|EntityDamageperc_add=0.02,0.1tier:1,90|AddBuff/xin_debuff_vuln_zombie|40|10,2,25,40
+ArmorPierce|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchTargetArmor|{"dTargetArmor": "-0.05,-0.2"}|TargetArmorperc_add=-0.05,-0.2tier:1,90|-|-|20,35,5
+Execute|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchExecute|{"dProcChance": "0.300"}|-|AddBuff/xin_mark_execute|30|2,30,50,8
+FireAspect|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchDmg|{"dEntityDamage": "0.03,0.18"}|EntityDamageperc_add=0.03,0.18tier:1,90|AddBuff/xin_buff_burn|40|40
+FrostAspect|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchFrostAspect|{"dProcChance": "0.300"}|-|AddBuff/buffInjurySlow|30|30
+PoisonBlade|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchPoisonBlade|{"dProcChance": "0.400"}|-|AddBuff/xin_debuff_poison|40|20,40
+Bleed|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchBleed|{"dProcChance": "0.400"}|-|AddBuff/buffInjuryBleedingOne|40|40
+Lightning|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchLightning|{"dProcChance": "0.250"}|-|AddBuff/buffShocked|25|25
+BloodDrinker|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchHealthSteal|{"dHealthSteal": "0.02,0.06"}|HealthStealperc_add=0.02,0.06tier:1,90|-|-|2,6
+ManaDrinker|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchStamRegen|{"dStaminaChangeOT": "0.05,0.15"}|StaminaChangeOTperc_add=0.05,0.15tier:1,90|-|-|15,5
+Knockback|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchKnockback|{"dProcChance": "0.350"}|-|AddBuff/buffInjuryKnockdown01|35|35
+Stun|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchStun|{"dProcChance": "0.250"}|-|AddBuff/buffInjuryStunned02|25|25
+Cripple|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchCripple|{"dProcChance": "0.300"}|-|AddBuff/xin_debuff_weaken_arms|30|30
+Disarm|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchDisarm|{"dProcChance": "0.200"}|-|AddBuff/xin_debuff_disarm_weak|20|20
+Loot|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchLootQty|{"dLootQuantity": "0.1,0.3"}|LootQuantityperc_add=0.1,0.3tier:1,90|-|-|10,30
+XPRepair|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchXpGain|{"dPlayerExpGain": "0.05,0.1"}|PlayerExpGainperc_add=0.05,0.1tier:1,90|-|-|10,5
+Scavenger|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchLootProb|{"dLootDropProb": "0.1,0.3"}|LootDropProbperc_add=0.1,0.3tier:1,90|-|-|10,30
+WildLore|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchHarvest|{"dHarvestCount": "0.1,0.3"}|HarvestCountperc_add=0.1,0.3tier:1,90|-|-|10,30
+Immortal|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchDur|{"dDegradationPerUse": "-0.25,-0.5"}|DegradationPerUseperc_add=-0.25,-0.5tier:1,90|-|-|25,50
+Lightweight|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchStamCost|{"dStaminaLoss": "-0.15,-0.45"}|StaminaLossperc_add=-0.15,-0.45tier:1,90|-|-|15,45
+Swift|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchAtkSpeed|{"dAttacksPerMinute": "0.05,0.15"}|AttacksPerMinuteperc_add=0.05,0.15tier:1,90|-|-|15,5
+Might|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchBlockDmg|{"dBlockDamage": "0.1,0.3"}|BlockDamageperc_add=0.1,0.3tier:1,90|-|-|10,30
+Nimble|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchMobility|{"dMobility": "0.05,0.1"}|Mobilityperc_add=0.05,0.1tier:1,90|-|-|10,5
+Onslaught|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchDmg|{"dEntityDamage": "0.03,0.09"}|EntityDamageperc_add=0.03,0.09tier:1,90|AddBuff/xin_buff_onslaught|-|3,9
+ExecutionerBreath|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchDmg|{"dEntityDamage": "0.02"}|EntityDamageperc_add=0.02|AddBuff/xin_buff_stamina_refill|-|2
+SoulHarvest|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchDmg|{"dEntityDamage": "0.03,0.12"}|EntityDamageperc_add=0.03,0.12tier:1,90|AddBuff/xin_buff_soulharvest|-|12,3
+Guard|melee|noMods,tool,ranged,gun,armor,parts,admin,zombieHand|xinEnchPdr|{"dPhysicalDamageResist": "0.04,0.12"}|PhysicalDamageResistperc_add=0.04,0.12tier:1,90|-|-|12,4
+
+### ui_display 里各 display_type 引用的条目
+
+xinEnchAtkSpeed -> [('#dAttacksPerMinute', '15', 'statAttacksPerMinute', 'Percent', 'true')]
+xinEnchBleed -> [('#dProcChance', '40', 'xinStatProcChance', 'Percent', 'true')]
+xinEnchBlockDmg -> [('#dBlockDamage', '30', 'statBlockDamage', 'Percent', 'true')]
+xinEnchCripple -> [('#dProcChance', '30', 'xinStatProcChance', 'Percent', 'true')]
+xinEnchDisarm -> [('#dProcChance', '20', 'xinStatProcChance', 'Percent', 'true')]
+xinEnchDmg -> [('#dEntityDamage', '45', 'statEntityDamage', 'Percent', 'true')]
+xinEnchDur -> [('#dDegradationPerUse', '50', 'statDegradationPerUse', 'Percent', None)]
+xinEnchExecute -> [('#dProcChance', '30', 'xinStatProcChance', 'Percent', 'true')]
+xinEnchFrostAspect -> [('#dProcChance', '30', 'xinStatProcChance', 'Percent', 'true')]
+xinEnchHarvest -> [('#dHarvestCount', '30', 'xinStatHarvestCount', 'Percent', 'true')]
+xinEnchHealthSteal -> [('#dHealthSteal', '6', 'xinStatHealthSteal', 'Percent', 'true')]
+xinEnchKnockback -> [('#dProcChance', '35', 'xinStatProcChance', 'Percent', 'true')]
+xinEnchLightning -> [('#dProcChance', '25', 'xinStatProcChance', 'Percent', 'true')]
+xinEnchLootProb -> [('#dLootDropProb', '30', 'xinStatLootDropProb', 'Percent', 'true')]
+xinEnchLootQty -> [('#dLootQuantity', '30', 'xinStatLootQuantity', 'Percent', 'true')]
+xinEnchMobility -> [('#dMobility', '10', 'statMobility', 'Percent', 'true')]
+xinEnchPdr -> [('#dPhysicalDamageResist', '12', 'statPhysicalDamageResist', 'Percent', 'true')]
+xinEnchPoisonBlade -> [('#dProcChance', '40', 'xinStatProcChance', 'Percent', 'true')]
+xinEnchStamCost -> [('#dStaminaLoss', '45', 'statStaminaLoss', 'Percent', None)]
+xinEnchStamRegen -> [('#dStaminaChangeOT', '15', 'statStaminaChangeOT', 'Percent', 'true')]
+xinEnchStun -> [('#dProcChance', '25', 'xinStatProcChance', 'Percent', 'true')]
+xinEnchTargetArmor -> [('#dTargetArmor', '20', 'statTargetArmor', 'Percent', None)]
+xinEnchXpGain -> [('#dPlayerExpGain', '10', 'statPlayerExpGain', 'Percent', 'true')]
+
+### 描述全文（简中）
+
+[Sharp] 直接提高武器伤害，不看目标任何属性。近战伤害 10%（品质1）→ 45%（品质90）。只能装入近战武器。
+    NAME键: 附魔书·锋利
+[UndeadSlayer] 按目标血量放大对丧尸的易伤。近战伤害 2%（品质1）→ 10%（品质90）。仅对丧尸生效；命中时 40% 概率：目标受到的伤害 +25%（随目标最大血量放大）、8 秒。只能装入近战武器。
+    NAME键: 附魔书·亡灵杀手
+[ArmorPierce] 削甲并按目标血量附加易伤。目标护甲 -5%（品质1）→ -20%（品质90）。命中时 35% 概率：目标受到的伤害 +20%（随目标最大血量放大）、6 秒。只能装入近战武器。
+    NAME键: 附魔书·破甲
+[Execute] 按目标血量放大短时易伤。近战伤害 2%（品质1）→ 8%（品质90）。命中时 30% 概率：目标受到的伤害 +50%（随目标最大血量放大）、5 秒。只能装入近战武器。
+    NAME键: 附魔书·处决
+[FireAspect] 火焰附魔：命中时点燃目标，有 40% 概率造成每秒 1.5 点持续伤害、持续 10 秒；同时提高近战伤害，近战伤害随品质变化。只能装入近战武器。
+    NAME键: 附魔书·火焰附魔
+[FrostAspect] 命中时冻缓目标。命中时 30% 概率给目标施加负面效果（buffInjurySlow）。只能装入近战武器。
+    NAME键: 附魔书·冰霜附魔
+[PoisonBlade] 命中时使目标中毒。命中时 40% 概率：目标受到的伤害 +20%（随目标最大血量放大）、每秒 25 点持续伤害、8 秒。只能装入近战武器。
+    NAME键: 附魔书·毒刃
+[Bleed] 命中时使目标流血。命中时 40% 概率给目标施加负面效果（buffInjuryBleedingOne）。只能装入近战武器。
+    NAME键: 附魔书·流血
+[Lightning] 命中时电击目标。命中时 25% 概率给目标施加负面效果（buffShocked）。只能装入近战武器。
+    NAME键: 附魔书·雷击
+[BloodDrinker] 按伤害比例回血。吸血 2%（品质1）→ 6%（品质90）。只能装入近战武器。
+    NAME键: 附魔书·饮血
+[ManaDrinker] 加快挥砍时的体力回复。体力回复 5%（品质1）→ 15%（品质90）。只能装入近战武器。
+    NAME键: 附魔书·饮魔
+[Knockback] 命中时把目标打倒。命中时 35% 概率给目标施加负面效果（buffInjuryKnockdown01）。只能装入近战武器。
+    NAME键: 附魔书·击退
+[Stun] 命中时震慑目标。命中时 25% 概率给目标施加负面效果（buffInjuryStunned02）。只能装入近战武器。
+    NAME键: 附魔书·震荡
+[Cripple] 命中时拖慢目标。命中时 30% 概率给目标施加负面效果（buffBatterUpSlowDown）。只能装入近战武器。
+    NAME键: 附魔书·致残
+[Disarm] 命中时把目标打倒更久。命中时 20% 概率给目标施加负面效果（buffInjuryKnockdown02）。只能装入近战武器。
+    NAME键: 附魔书·缴械
+[Loot] 提高开箱与战利品数量。战利品数量 10%（品质1）→ 30%（品质90）。只能装入近战武器。
+    NAME键: 附魔书·掠夺
+[XPRepair] 提高获得经验。经验获取 5%（品质1）→ 10%（品质90）。只能装入近战武器。
+    NAME键: 附魔书·经验修补
+[Scavenger] 提高掉落概率。掉落概率 10%（品质1）→ 30%（品质90）。只能装入近战武器。
+    NAME键: 附魔书·清道夫
+[WildLore] 提高采集产出。采集数量 10%（品质1）→ 30%（品质90）。只能装入近战武器。
+    NAME键: 附魔书·荒野学识
+[Immortal] 大幅减缓耐久损耗。耐久损耗 -25%（品质1）→ -50%（品质90）。只能装入近战武器。
+    NAME键: 附魔书·不朽
+[Lightweight] 降低挥砍体力消耗。体力消耗 -15%（品质1）→ -45%（品质90）。只能装入近战武器。
+    NAME键: 附魔书·轻量化
+[Swift] 提高挥砍速度。攻击速度 5%（品质1）→ 15%（品质90）。只能装入近战武器。
+    NAME键: 附魔书·迅捷
+[Might] 提高对物块伤害。方块伤害 10%（品质1）→ 30%（品质90）。只能装入近战武器。
+    NAME键: 附魔书·力量
+[Nimble] 提高持械移动速度。移动速度 5%（品质1）→ 10%（品质90）。只能装入近战武器。
+    NAME键: 附魔书·灵巧
+[Onslaught] 击杀后短时增强自身。近战伤害 3%（品质1）→ 9%（品质90）。击杀时 必定：5 秒。只能装入近战武器。
+    NAME键: 附魔书·猛攻
+[ExecutionerBreath] 击杀后立刻回体力。近战伤害 2%（定值）。击杀时 必定：1 秒。只能装入近战武器。
+    NAME键: 附魔书·处刑者之息
+[SoulHarvest] 击杀后获得长时增伤。近战伤害 3%（品质1）→ 12%（品质90）。击杀时 必定：45 秒。只能装入近战武器。
+    NAME键: 附魔书·灵魂收割
+[Guard] 降低受到的物理伤害。物理减伤 4%（品质1）→ 12%（品质90）。只能装入近战武器。
+    NAME键: 附魔书·守护

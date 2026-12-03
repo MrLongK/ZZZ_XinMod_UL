@@ -1,0 +1,64 @@
+﻿# ============================================================================
+# 04-004_AutoMagRefill.dll 编译脚本（ZZZ_XinMod_UL · 自动补弹）
+# 用法：powershell -ExecutionPolicy Bypass -File build_automagrefill.ps1
+# 依赖：VS2022 BuildTools 的 Roslyn csc.exe（本机无 .NET SDK，dotnet build 必失败）
+#
+# 说明：
+#   1) 源目录含中文，csc 在中文路径上会静默失败（只报 exit 1）→ 先拷到纯 ASCII 临时目录；
+#   2) 程序集标识写在元数据里，编译输出用原名 AutoMagRefill，部署时改名 04-004_AutoMagRefill.dll；
+#   3) 游戏运行中不能覆盖 DLL（文件被独占）→ 自动改出 .dll.new，等看门狗在退出后替换。
+# ============================================================================
+
+$ErrorActionPreference = 'Stop'
+
+$gameRoot = "E:\Steam\steamapps\common\7 Days To Die"
+$managed  = "$gameRoot\7DaysToDie_Data\Managed"
+$harmony  = "$gameRoot\Mods\0_TFP_Harmony\0Harmony.dll"
+$csc      = "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin\Roslyn\csc.exe"
+
+$srcDir = $PSScriptRoot
+$outDir = Join-Path $gameRoot 'Mods\ZZZ_XinMod_UL'
+$out    = Join-Path $outDir '04-004_AutoMagRefill.dll'
+
+$stageDir = "C:\Users\Administrator\AppData\Local\Temp\zzz_automagrefill_build"
+if (Test-Path $stageDir) { Remove-Item $stageDir -Recurse -Force }
+New-Item -ItemType Directory -Path $stageDir -Force | Out-Null
+$srcName = 'AutoMagRefill.cs'
+$src = Join-Path $stageDir $srcName
+Copy-Item (Join-Path $srcDir $srcName) $src -Force
+
+$asmOut = Join-Path $stageDir 'AutoMagRefill.dll'
+
+if (-not (Test-Path $src))     { throw "source not found: $src" }
+if (-not (Test-Path $csc))     { throw "csc not found: $csc" }
+if (-not (Test-Path $harmony)) { throw "harmony not found: $harmony" }
+
+$running = Get-Process 7DaysToDie -ErrorAction SilentlyContinue
+if ($running) {
+    $out = "$out.new"
+    Write-Output "WARN: 7 Days To Die is running (PID $($running.Id)); output redirected to .dll.new"
+}
+
+Write-Output "csc : $csc"
+Write-Output "src : $src"
+Write-Output "out : $out"
+
+& $csc /noconfig /nostdlib /target:library /codepage:65001 `
+    "/out:$asmOut" `
+    "/reference:$managed\mscorlib.dll" `
+    "/reference:$managed\System.dll" `
+    "/reference:$managed\System.Core.dll" `
+    "/reference:$managed\netstandard.dll" `
+    "/reference:$managed\UnityEngine.dll" `
+    "/reference:$managed\UnityEngine.CoreModule.dll" `
+    "/reference:$harmony" `
+    "/reference:$managed\Assembly-CSharp.dll" `
+    "/reference:$managed\LogLibrary.dll" `
+    $src
+
+if ($LASTEXITCODE -ne 0) { throw "COMPILE FAILED (exit $LASTEXITCODE)" }
+if (-not (Test-Path $asmOut)) { throw "output missing: $asmOut" }
+Copy-Item $asmOut $out -Force
+
+$f = Get-Item $out
+Write-Output ("BUILD OK -> " + $f.FullName + "  (" + $f.Length + " bytes, " + $f.LastWriteTime + ")")

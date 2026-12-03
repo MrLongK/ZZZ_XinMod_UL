@@ -1,0 +1,95 @@
+Key,File,Type,UsedInMainMenu,NoTranslate,english,Context / Alternate Text,german,spanish,french,italian,japanese,koreana,polish,brazilian,russian,turkish,schinese,tchinese
+xinMod_Ench_Sharp,Items,Item,,,Enchant Book: Sharpness,,,,,,,,,,,,附魔书·锋利,附魔书·锋利
+xinMod_Ench_SharpDesc,Items,Item,,,Install into a melee weapon to gain Sharpness. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「锋利」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「锋利」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_UndeadSlayer,Items,Item,,,Enchant Book: Undead Slayer,,,,,,,,,,,,附魔书·亡灵杀手,附魔书·亡灵杀手
+xinMod_Ench_UndeadSlayerDesc,Items,Item,,,Install into a melee weapon to gain Undead Slayer. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「亡灵杀手」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「亡灵杀手」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_BeastSlayer,Items,Item,,,Enchant Book: Beast Slayer,,,,,,,,,,,,附魔书·节肢杀手,附魔书·节肢杀手
+xinMod_Ench_BeastSlayerDesc,Items,Item,,,Install into a melee weapon to gain Beast Slayer. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「节肢杀手」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「节肢杀手」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_GiantSlayer,Items,Item,,,Enchant Book: Giant Slayer,,,,,,,,,,,,附魔书·巨人杀手,附魔书·巨人杀手
+xinMod_Ench_GiantSlayerDesc,Items,Item,,,Install into a melee weapon to gain Giant Slayer. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「巨人杀手」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「巨人杀手」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Dragonslayer,Items,Item,,,Enchant Book: Dragonslayer,,,,,,,,,,,,附魔书·屠龙,附魔书·屠龙
+xinMod_Ench_DragonslayerDesc,Items,Item,,,Install into a melee weapon to gain Dragonslayer. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「屠龙」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「屠龙」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_ArmorPierce,Items,Item,,,Enchant Book: Armor Piercing,,,,,,,,,,,,附魔书·破甲,附魔书·破甲
+xinMod_Ench_ArmorPierceDesc,Items,Item,,,Install into a melee weapon to gain Armor Piercing. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「破甲」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「破甲」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Density,Items,Item,,,Enchant Book: Density,,,,,,,,,,,,附魔书·密度,附魔书·密度
+xinMod_Ench_DensityDesc,Items,Item,,,Install into a melee weapon to gain Density. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「密度」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「密度」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_HeavyBlow,Items,Item,,,Enchant Book: Heavy Blow,,,,,,,,,,,,附魔书·重击,附魔书·重击
+xinMod_Ench_HeavyBlowDesc,Items,Item,,,Install into a melee weapon to gain Heavy Blow. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「重击」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「重击」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Execute,Items,Item,,,Enchant Book: Execute,,,,,,,,,,,,附魔书·处决,附魔书·处决
+xinMod_Ench_ExecuteDesc,Items,Item,,,Install into a melee weapon to gain Execute. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「处决」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「处决」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_PerfectStrike,Items,Item,,,Enchant Book: Perfect Strike,,,,,,,,,,,,附魔书·完美打击,附魔书·完美打击
+xinMod_Ench_PerfectStrikeDesc,Items,Item,,,Install into a melee weapon to gain Perfect Strike. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「完美打击」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「完美打击」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_FireAspect,Items,Item,,,Enchant Book: Fire Aspect,,,,,,,,,,,,附魔书·火焰附加,附魔书·火焰附加
+xinMod_Ench_FireAspectDesc,Items,Item,,,Install into a melee weapon to gain Fire Aspect. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「火焰附加」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「火焰附加」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_FrostAspect,Items,Item,,,Enchant Book: Frost Aspect,,,,,,,,,,,,附魔书·冰霜附加,附魔书·冰霜附加
+xinMod_Ench_FrostAspectDesc,Items,Item,,,Install into a melee weapon to gain Frost Aspect. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「冰霜附加」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「冰霜附加」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_PoisonBlade,Items,Item,,,Enchant Book: Poison Blade,,,,,,,,,,,,附魔书·毒刃,附魔书·毒刃
+xinMod_Ench_PoisonBladeDesc,Items,Item,,,Install into a melee weapon to gain Poison Blade. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「毒刃」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「毒刃」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Bleed,Items,Item,,,Enchant Book: Bleed,,,,,,,,,,,,附魔书·出血,附魔书·出血
+xinMod_Ench_BleedDesc,Items,Item,,,Install into a melee weapon to gain Bleed. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「出血」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「出血」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Lightning,Items,Item,,,Enchant Book: Lightning,,,,,,,,,,,,附魔书·雷击,附魔书·雷击
+xinMod_Ench_LightningDesc,Items,Item,,,Install into a melee weapon to gain Lightning. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「雷击」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「雷击」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_BloodDrinker,Items,Item,,,Enchant Book: Blood Drinker,,,,,,,,,,,,附魔书·汲血,附魔书·汲血
+xinMod_Ench_BloodDrinkerDesc,Items,Item,,,Install into a melee weapon to gain Blood Drinker. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「汲血」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「汲血」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_ManaDrinker,Items,Item,,,Enchant Book: Mana Drinker,,,,,,,,,,,,附魔书·吸魔,附魔书·吸魔
+xinMod_Ench_ManaDrinkerDesc,Items,Item,,,Install into a melee weapon to gain Mana Drinker. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「吸魔」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「吸魔」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Knockback,Items,Item,,,Enchant Book: Knockback,,,,,,,,,,,,附魔书·击退,附魔书·击退
+xinMod_Ench_KnockbackDesc,Items,Item,,,Install into a melee weapon to gain Knockback. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「击退」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「击退」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Stun,Items,Item,,,Enchant Book: Stun,,,,,,,,,,,,附魔书·眩晕,附魔书·眩晕
+xinMod_Ench_StunDesc,Items,Item,,,Install into a melee weapon to gain Stun. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「眩晕」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「眩晕」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Cripple,Items,Item,,,Enchant Book: Cripple,,,,,,,,,,,,附魔书·致残,附魔书·致残
+xinMod_Ench_CrippleDesc,Items,Item,,,Install into a melee weapon to gain Cripple. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「致残」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「致残」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Disarm,Items,Item,,,Enchant Book: Disarm,,,,,,,,,,,,附魔书·缴械,附魔书·缴械
+xinMod_Ench_DisarmDesc,Items,Item,,,Install into a melee weapon to gain Disarm. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「缴械」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「缴械」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Loot,Items,Item,,,Enchant Book: Looting,,,,,,,,,,,,附魔书·抢夺,附魔书·抢夺
+xinMod_Ench_LootDesc,Items,Item,,,Install into a melee weapon to gain Looting. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「抢夺」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「抢夺」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Durability,Items,Item,,,Enchant Book: Durability,,,,,,,,,,,,附魔书·耐久,附魔书·耐久
+xinMod_Ench_DurabilityDesc,Items,Item,,,Install into a melee weapon to gain Durability. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「耐久」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「耐久」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_XPRepair,Items,Item,,,Enchant Book: XP Repair,,,,,,,,,,,,附魔书·经验修补,附魔书·经验修补
+xinMod_Ench_XPRepairDesc,Items,Item,,,Install into a melee weapon to gain XP Repair. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「经验修补」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「经验修补」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Scavenger,Items,Item,,,Enchant Book: Scavenger,,,,,,,,,,,,附魔书·清道夫,附魔书·清道夫
+xinMod_Ench_ScavengerDesc,Items,Item,,,Install into a melee weapon to gain Scavenger. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「清道夫」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「清道夫」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_WildLore,Items,Item,,,Enchant Book: Wild Lore,,,,,,,,,,,,附魔书·荒野学识,附魔书·荒野学识
+xinMod_Ench_WildLoreDesc,Items,Item,,,Install into a melee weapon to gain Wild Lore. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「荒野学识」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「荒野学识」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Immortal,Items,Item,,,Enchant Book: Immortal,,,,,,,,,,,,附魔书·不朽,附魔书·不朽
+xinMod_Ench_ImmortalDesc,Items,Item,,,Install into a melee weapon to gain Immortal. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「不朽」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「不朽」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Lightweight,Items,Item,,,Enchant Book: Lightweight,,,,,,,,,,,,附魔书·轻盈,附魔书·轻盈
+xinMod_Ench_LightweightDesc,Items,Item,,,Install into a melee weapon to gain Lightweight. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「轻盈」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「轻盈」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Swift,Items,Item,,,Enchant Book: Swiftness,,,,,,,,,,,,附魔书·迅捷,附魔书·迅捷
+xinMod_Ench_SwiftDesc,Items,Item,,,Install into a melee weapon to gain Swiftness. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「迅捷」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「迅捷」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Might,Items,Item,,,Enchant Book: Might,,,,,,,,,,,,附魔书·巨力,附魔书·巨力
+xinMod_Ench_MightDesc,Items,Item,,,Install into a melee weapon to gain Might. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「巨力」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「巨力」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Nimble,Items,Item,,,Enchant Book: Nimbleness,,,,,,,,,,,,附魔书·灵巧,附魔书·灵巧
+xinMod_Ench_NimbleDesc,Items,Item,,,Install into a melee weapon to gain Nimbleness. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「灵巧」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「灵巧」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Combo,Items,Item,,,Enchant Book: Combo,,,,,,,,,,,,附魔书·连击,附魔书·连击
+xinMod_Ench_ComboDesc,Items,Item,,,Install into a melee weapon to gain Combo. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「连击」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「连击」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Charge,Items,Item,,,Enchant Book: Charge,,,,,,,,,,,,附魔书·蓄力,附魔书·蓄力
+xinMod_Ench_ChargeDesc,Items,Item,,,Install into a melee weapon to gain Charge. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「蓄力」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「蓄力」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Berserk,Items,Item,,,Enchant Book: Berserk,,,,,,,,,,,,附魔书·狂战,附魔书·狂战
+xinMod_Ench_BerserkDesc,Items,Item,,,Install into a melee weapon to gain Berserk. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「狂战」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「狂战」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Onslaught,Items,Item,,,Enchant Book: Onslaught,,,,,,,,,,,,附魔书·猛攻,附魔书·猛攻
+xinMod_Ench_OnslaughtDesc,Items,Item,,,Install into a melee weapon to gain Onslaught. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「猛攻」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「猛攻」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Echo,Items,Item,,,Enchant Book: Echo,,,,,,,,,,,,附魔书·回响,附魔书·回响
+xinMod_Ench_EchoDesc,Items,Item,,,Install into a melee weapon to gain Echo. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「回响」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「回响」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_ExecutionerBreath,Items,Item,,,Enchant Book: Executioner Breath,,,,,,,,,,,,附魔书·处刑者之息,附魔书·处刑者之息
+xinMod_Ench_ExecutionerBreathDesc,Items,Item,,,Install into a melee weapon to gain Executioner Breath. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「处刑者之息」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「处刑者之息」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_SoulHarvest,Items,Item,,,Enchant Book: Soul Harvest,,,,,,,,,,,,附魔书·灵魂收割,附魔书·灵魂收割
+xinMod_Ench_SoulHarvestDesc,Items,Item,,,Install into a melee weapon to gain Soul Harvest. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「灵魂收割」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「灵魂收割」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_NightWalker,Items,Item,,,Enchant Book: Night Walker,,,,,,,,,,,,附魔书·夜行者,附魔书·夜行者
+xinMod_Ench_NightWalkerDesc,Items,Item,,,Install into a melee weapon to gain Night Walker. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「夜行者」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「夜行者」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_BloodMoon,Items,Item,,,Enchant Book: Blood Moon Frenzy,,,,,,,,,,,,附魔书·血月狂热,附魔书·血月狂热
+xinMod_Ench_BloodMoonDesc,Items,Item,,,Install into a melee weapon to gain Blood Moon Frenzy. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「血月狂热」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「血月狂热」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Dawn,Items,Item,,,Enchant Book: Dawn,,,,,,,,,,,,附魔书·晨曦,附魔书·晨曦
+xinMod_Ench_DawnDesc,Items,Item,,,Install into a melee weapon to gain Dawn. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「晨曦」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「晨曦」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_HellInfusion,Items,Item,,,Enchant Book: Hell Infusion,,,,,,,,,,,,附魔书·地狱灌注,附魔书·地狱灌注
+xinMod_Ench_HellInfusionDesc,Items,Item,,,Install into a melee weapon to gain Hell Infusion. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「地狱灌注」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「地狱灌注」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_RainBaptism,Items,Item,,,Enchant Book: Rain Baptism,,,,,,,,,,,,附魔书·雨水洗礼,附魔书·雨水洗礼
+xinMod_Ench_RainBaptismDesc,Items,Item,,,Install into a melee weapon to gain Rain Baptism. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「雨水洗礼」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「雨水洗礼」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Thorns,Items,Item,,,Enchant Book: Thorns,,,,,,,,,,,,附魔书·荆棘,附魔书·荆棘
+xinMod_Ench_ThornsDesc,Items,Item,,,Install into a melee weapon to gain Thorns. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「荆棘」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「荆棘」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_FrostSpike,Items,Item,,,Enchant Book: Frost Spike,,,,,,,,,,,,附魔书·寒霜之刺,附魔书·寒霜之刺
+xinMod_Ench_FrostSpikeDesc,Items,Item,,,Install into a melee weapon to gain Frost Spike. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「寒霜之刺」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「寒霜之刺」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Rebound,Items,Item,,,Enchant Book: Rebound,,,,,,,,,,,,附魔书·回弹,附魔书·回弹
+xinMod_Ench_ReboundDesc,Items,Item,,,Install into a melee weapon to gain Rebound. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「回弹」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「回弹」。效果随本书品质（1-90）线性增强。
+xinMod_Ench_Guard,Items,Item,,,Enchant Book: Guard,,,,,,,,,,,,附魔书·守势,附魔书·守势
+xinMod_Ench_GuardDesc,Items,Item,,,Install into a melee weapon to gain Guard. Effect scales with this book's quality (1-90).,,,,,,,,,,,,装入近战武器后获得「守势」。效果随本书品质（1-90）线性增强。,装入近战武器后获得「守势」。效果随本书品质（1-90）线性增强。

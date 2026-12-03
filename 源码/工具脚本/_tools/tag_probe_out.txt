@@ -1,0 +1,60 @@
+
+### UL 带 tags 的节点数: 580
+  melee        0
+  weapon       0
+  tool         0
+  armor        0
+  noMods       0
+  ranged       0
+  gun          0
+  parts        0
+  admin        0
+  zombieHand   0
+  armorChest   0
+  armorHead    0
+  armorLegs    0
+  armorFeet    0
+  armorHands   0
+  -- 带 melee 的样例物品 --
+  -- 带 weapon,tool 的样例物品 --
+  -- 带 armor 的样例物品 --
+
+### VANILLA 带 tags 的节点数: 2180
+  melee        0
+  weapon       0
+  tool         0
+  armor        0
+  noMods       0
+  ranged       1
+  gun          1
+  parts        0
+  admin        17
+  zombieHand   0
+  armorChest   0
+  armorHead    0
+  armorLegs    0
+  armorFeet    0
+  armorHands   0
+  -- 带 melee 的样例物品 --
+  -- 带 weapon,tool 的样例物品 --
+  -- 带 armor 的样例物品 --
+
+### MOD 带 tags 的节点数: 86
+  melee        0
+  weapon       0
+  tool         0
+  armor        0
+  noMods       0
+  ranged       0
+  gun          0
+  parts        0
+  admin        0
+  zombieHand   0
+  armorChest   0
+  armorHead    0
+  armorLegs    0
+  armorFeet    0
+  armorHands   0
+  -- 带 melee 的样例物品 --
+  -- 带 weapon,tool 的样例物品 --
+  -- 带 armor 的样例物品 --

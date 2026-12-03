@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<configs>
+
+	<!-- ================================================================
+	     传送石碑 配方（v3.5.0 材料改版）
+	     ================================================================
+	     改版原因：亡灵遗产里「银粒」没有固定来源，只能挖矿时小概率掉，
+	     配方里要 10 个不现实，传不开；顺带把同样卡人的「钢板」也去掉。
+
+	     两处关键修正：
+
+	     1) 工作台改成亡灵遗产自己的工作台
+	        原配方写 craft_area="workbench"（原版工作台）。
+	        亡灵遗产的工作台是 ulmStationWorkbench_1 / _2 / _3，
+	        其中 _1 的 CraftingAreaRecipes 是 "ulmStationWorkbench_1"，
+	        _2 是 "..._1,..._2"，_3 是 "..._1,..._2,..._3" ——
+	        也就是说写 _1 就能在三级工作台上都做出来，最通用。
+	        写在原版 workbench 上，亡灵遗产玩家基本碰不到。
+
+	     2) 材料全部换成基础量产材料
+	        去掉 resourceSilverNugget（银粒，挖矿小概率掉，无固定来源）
+	        去掉 resourceForgedSteel（钢板，只能靠三级动力熔炉炼，
+	             而三级动力熔炉自己就要 100 钢板，是死循环）
+
+	     现材料构成：
+	       ulmResourceOreStone                大石头   挖石头到处有
+	       resourceForgedIron                 铁板     熔炉炼铁矿，前期就有
+	       resourceElectricParts              电子零件 拆电器
+	       ulmResourceElectronicCircuitboard  电路板   拆电器
+	       resourceMechanicalParts            机械零件 拆车/拆机器
+
+	     调整后石碑大约在第一次血月前后就能攒出来，回城药水更便宜，
+	     但仍然要专门跑一趟拆电器、攒够铁板，不是随手就能造。
+	     ================================================================ -->
+
+	<append xpath="/recipes">
+
+		<!-- 传送石碑：放置成方块后短按 E 打开传送网络菜单，可命名、可传送；
+		     长按 E 两秒把石碑收回背包。详细用法见 ModInfo.xml 与 README.md。 -->
+		<recipe name="ulmWaystone" count="1" craft_time="120" craft_area="ulmStationWorkbench_1" craft_exp_gain="0">
+			<ingredient name="ulmResourceOreStone" count="120" />
+			<ingredient name="resourceForgedIron" count="60" />
+			<ingredient name="resourceElectricParts" count="30" />
+			<ingredient name="ulmResourceElectronicCircuitboard" count="20" />
+			<ingredient name="resourceMechanicalParts" count="25" />
+		</recipe>
+
+		<!-- 回城药水：一次性消耗品，拿在手上左键使用（2.5 秒喝水动作），
+		     立刻回到「设为家」的那座石碑；没设过家就回最早注册的石碑。
+		     v3.2.0 起不再以床/睡袋为目标。用掉即毁，材料需求很低。 -->
+		<recipe name="ulmRecallCharm" count="1" craft_time="30" craft_area="ulmStationWorkbench_1" craft_exp_gain="0">
+			<ingredient name="ulmResourceOreStone" count="20" />
+			<ingredient name="resourceForgedIron" count="10" />
+			<ingredient name="resourceElectricParts" count="8" />
+			<ingredient name="ulmResourceElectronicCircuitboard" count="4" />
+			<ingredient name="resourceMechanicalParts" count="6" />
+		</recipe>
+
+	</append>
+
+</configs>

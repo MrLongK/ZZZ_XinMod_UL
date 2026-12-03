@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  离线身份锚（XinOfflineIdentity）配置，由插件自读，不是游戏 XML 补丁。
+  puid   ：原来的 EOS 跨平台玩家 ID，即存档 Player\EOS_(puid).ttp 中间那串十六进制。
+           留空 表示不接管身份，走游戏原生平台逻辑。
+  enabled：false 表示临时关闭锚定，例如以后要正常联机时。
+-->
+<offlineIdentity enabled="true" puid="0002dc906dd54c9f9156ab2183d63528" />

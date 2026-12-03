@@ -1,0 +1,925 @@
+[
+ {
+  "name": "xinMod_Ench_Sharp",
+  "tags": "xinEnchAll,xinEnchGrpA,xinEnchSharp,xinIdxinModEnchSharp",
+  "eff": [
+   "P:EntityDamage=0.1,0.45"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchDmg"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_UndeadSlayer",
+  "tags": "xinEnchAll,xinEnchGrpA,xinEnchUndeadSlayer,xinIdxinModEnchUndeadSlayer",
+  "eff": [
+   "P:EntityDamage=0.02,0.1",
+   "T:onSelfAttackedOther->xin_debuff_vuln_zombie"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchDmg"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_BeastSlayer",
+  "tags": "xinEnchGrpA,xinEnchBeastSlayer",
+  "eff": [
+   "P:EntityDamage=0.02,0.1",
+   "T:onSelfAttackedOther->xin_debuff_vuln_animal"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_GiantSlayer",
+  "tags": "xinEnchGrpA,xinEnchGiantSlayer",
+  "eff": [
+   "P:EntityDamage=0.02,0.08",
+   "T:onSelfAttackedOther->xin_debuff_vuln_giant"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Dragonslayer",
+  "tags": "xinEnchGrpA,xinEnchDragonslayer",
+  "eff": [
+   "P:EntityDamage=0.02,0.06",
+   "T:onSelfAttackedOther->xin_debuff_vuln_boss"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_ArmorPierce",
+  "tags": "xinEnchAll,xinEnchGrpA2,xinEnchArmorPierce,xinIdxinModEnchArmorPierce",
+  "eff": [
+   "P:TargetArmor=-0.05,-0.2"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchTargetArmor"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Density",
+  "tags": "xinEnchDensity",
+  "eff": [
+   "P:EntityDamage=0.05,0.15"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_HeavyBlow",
+  "tags": "xinEnchHeavyBlow",
+  "eff": [
+   "P:EntityDamage=0.06,0.21"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Execute",
+  "tags": "xinEnchAll,xinEnchExecute,xinIdxinModEnchExecute",
+  "eff": [
+   "T:onSelfAttackedOther->xin_mark_execute"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ],
+   [
+    "DisplayType",
+    "xinEnchExecute"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_PerfectStrike",
+  "tags": "xinEnchPerfectStrike",
+  "eff": [
+   "P:EntityDamage=0.05,0.15"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_FireAspect",
+  "tags": "xinEnchAll,xinEnchGrpFire,xinEnchFireAspect,xinIdxinModEnchFireAspect",
+  "eff": [
+   "P:EntityDamage=0.03,0.18",
+   "T:onSelfAttackedOther->xin_buff_burn"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchDmg"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_FrostAspect",
+  "tags": "xinEnchAll,xinEnchGrpFrost,xinEnchFrostAspect,xinIdxinModEnchFrostAspect",
+  "eff": [
+   "T:onSelfAttackedOther->buffInjurySlow"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchFrostAspect"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_PoisonBlade",
+  "tags": "xinEnchAll,xinEnchGrpPoison,xinEnchPoisonBlade,xinIdxinModEnchPoisonBlade",
+  "eff": [
+   "T:onSelfAttackedOther->xin_debuff_poison"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchPoisonBlade"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Bleed",
+  "tags": "xinEnchAll,xinEnchGrpBleed,xinEnchBleed,xinIdxinModEnchBleed",
+  "eff": [
+   "T:onSelfAttackedOther->buffInjuryBleedingOne"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchBleed"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Lightning",
+  "tags": "xinEnchAll,xinEnchGrpLightning,xinEnchLightning,xinIdxinModEnchLightning",
+  "eff": [
+   "T:onSelfAttackedOther->buffShocked"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchLightning"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_BloodDrinker",
+  "tags": "xinEnchAll,xinEnchBloodDrinker,xinIdxinModEnchBloodDrinker",
+  "eff": [
+   "P:HealthSteal=0.02,0.06"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchHealthSteal"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_ManaDrinker",
+  "tags": "xinEnchAll,xinEnchManaDrinker,xinIdxinModEnchManaDrinker",
+  "eff": [
+   "P:StaminaChangeOT=0.05,0.15"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchStamRegen"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Knockback",
+  "tags": "xinEnchAll,xinEnchKnockback,xinIdxinModEnchKnockback",
+  "eff": [
+   "T:onSelfAttackedOther->buffInjuryKnockdown01"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchKnockback"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Stun",
+  "tags": "xinEnchAll,xinEnchStun,xinIdxinModEnchStun",
+  "eff": [
+   "T:onSelfAttackedOther->buffInjuryStunned02"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchStun"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Cripple",
+  "tags": "xinEnchAll,xinEnchCripple,xinIdxinModEnchCripple",
+  "eff": [
+   "T:onSelfAttackedOther->xin_debuff_weaken_arms"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchCripple"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Disarm",
+  "tags": "xinEnchAll,xinEnchDisarm,xinIdxinModEnchDisarm",
+  "eff": [
+   "T:onSelfAttackedOther->xin_debuff_disarm_weak"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchDisarm"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Loot",
+  "tags": "xinEnchAll,xinEnchGrpC,xinEnchLoot,xinIdxinModEnchLoot",
+  "eff": [
+   "P:LootQuantity=0.1,0.3"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookWhite"
+   ],
+   [
+    "DisplayType",
+    "xinEnchLootQty"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Durability",
+  "tags": "xinEnchGrpD,xinEnchDurability",
+  "eff": [
+   "P:DegradationPerUse=-0.15,-0.45"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookWhite"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_XPRepair",
+  "tags": "xinEnchAll,xinEnchGrpD,xinEnchXPRepair,xinIdxinModEnchXPRepair",
+  "eff": [
+   "P:PlayerExpGain=0.05,0.1"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookWhite"
+   ],
+   [
+    "DisplayType",
+    "xinEnchXpGain"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Scavenger",
+  "tags": "xinEnchAll,xinEnchGrpC,xinEnchScavenger,xinIdxinModEnchScavenger",
+  "eff": [
+   "P:LootDropProb=0.1,0.3"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookWhite"
+   ],
+   [
+    "DisplayType",
+    "xinEnchLootProb"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_WildLore",
+  "tags": "xinEnchAll,xinEnchGrpC,xinEnchWildLore,xinIdxinModEnchWildLore",
+  "eff": [
+   "P:HarvestCount=0.1,0.3"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookWhite"
+   ],
+   [
+    "DisplayType",
+    "xinEnchHarvest"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Immortal",
+  "tags": "xinEnchAll,xinEnchGrpD,xinEnchImmortal,xinIdxinModEnchImmortal",
+  "eff": [
+   "P:DegradationPerUse=-0.25,-0.5"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookWhite"
+   ],
+   [
+    "DisplayType",
+    "xinEnchDur"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Lightweight",
+  "tags": "xinEnchAll,xinEnchLightweight,xinIdxinModEnchLightweight",
+  "eff": [
+   "P:StaminaLoss=-0.15,-0.45"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchStamCost"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Swift",
+  "tags": "xinEnchAll,xinEnchSwift,xinIdxinModEnchSwift",
+  "eff": [
+   "P:AttacksPerMinute=0.05,0.15"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchAtkSpeed"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Might",
+  "tags": "xinEnchAll,xinEnchMight,xinIdxinModEnchMight",
+  "eff": [
+   "P:BlockDamage=0.1,0.3"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchBlockDmg"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Nimble",
+  "tags": "xinEnchAll,xinEnchNimble,xinIdxinModEnchNimble",
+  "eff": [
+   "P:Mobility=0.05,0.1"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookGreen"
+   ],
+   [
+    "DisplayType",
+    "xinEnchMobility"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Combo",
+  "tags": "xinEnchCombo",
+  "eff": [
+   "P:EntityDamage=0.04,0.16"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Charge",
+  "tags": "xinEnchCharge",
+  "eff": [
+   "P:EntityDamage=0.04,0.12"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Berserk",
+  "tags": "xinEnchBerserk",
+  "eff": [
+   "P:EntityDamage=0.08,0.28"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Onslaught",
+  "tags": "xinEnchAll,xinEnchOnslaught,xinIdxinModEnchOnslaught",
+  "eff": [
+   "P:EntityDamage=0.03,0.09",
+   "T:onSelfKilledOther->xin_buff_onslaught"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ],
+   [
+    "DisplayType",
+    "xinEnchDmg"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Echo",
+  "tags": "xinEnchEcho",
+  "eff": [
+   "P:EntityDamage=0.05,0.125"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_ExecutionerBreath",
+  "tags": "xinEnchAll,xinEnchExecutionerBreath,xinIdxinModEnchExecutionerBreath",
+  "eff": [
+   "P:EntityDamage=0.02",
+   "T:onSelfKilledOther->xin_buff_stamina_refill"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ],
+   [
+    "DisplayType",
+    "xinEnchDmg"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_SoulHarvest",
+  "tags": "xinEnchAll,xinEnchSoulHarvest,xinIdxinModEnchSoulHarvest",
+  "eff": [
+   "P:EntityDamage=0.03,0.12",
+   "T:onSelfKilledOther->xin_buff_soulharvest"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ],
+   [
+    "DisplayType",
+    "xinEnchDmg"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_NightWalker",
+  "tags": "xinEnchGrpE,xinEnchNightWalker",
+  "eff": [
+   "P:EntityDamage=0.05,0.15"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_BloodMoon",
+  "tags": "xinEnchGrpE,xinEnchBloodMoon",
+  "eff": [
+   "P:EntityDamage=0.07,0.21"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Dawn",
+  "tags": "xinEnchGrpE,xinEnchDawn",
+  "eff": [
+   "P:Mobility=0.05,0.125"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_HellInfusion",
+  "tags": "xinEnchGrpE,xinEnchHellInfusion",
+  "eff": [
+   "P:EntityDamage=0.04,0.12",
+   "T:onSelfAttackedOther->buffBurningElement"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_RainBaptism",
+  "tags": "xinEnchGrpE,xinEnchRainBaptism",
+  "eff": [
+   "P:AttacksPerMinute=0.05,0.125"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Thorns",
+  "tags": "xinEnchThorns",
+  "eff": [
+   "P:PhysicalDamageResist=0.02,0.08",
+   "T:onOtherDamagedSelf->buffInjuryBleedingOne"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_FrostSpike",
+  "tags": "xinEnchFrostSpike",
+  "eff": [
+   "P:PhysicalDamageResist=0.02,0.06",
+   "T:onOtherDamagedSelf->buffInjurySlow"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Rebound",
+  "tags": "xinEnchRebound",
+  "eff": [
+   "P:PhysicalDamageResist=0.02,0.06",
+   "T:onOtherDamagedSelf->buffInjuryKnockdown01"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ]
+  ]
+ },
+ {
+  "name": "xinMod_Ench_Guard",
+  "tags": "xinEnchAll,xinEnchGuard,xinIdxinModEnchGuard",
+  "eff": [
+   "P:PhysicalDamageResist=0.04,0.12"
+  ],
+  "desc_key": [
+   [
+    "Extends",
+    "modGeneralMaster"
+   ],
+   [
+    "CustomIcon",
+    "xinEnchBookBlue"
+   ],
+   [
+    "DisplayType",
+    "xinEnchPdr"
+   ]
+  ]
+ }
+]

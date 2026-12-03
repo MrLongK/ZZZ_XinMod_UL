@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<configs>
+
+	<append xpath="/blocks">
+
+		<!-- ============================================================
+		     传送石碑：放下后按 E 打开传送网络菜单 —— 菜单里可以给脚下这座石碑命名，
+		     也可以挑任意一座已命名的石碑传送过去。名字与坐标存在存档目录的
+		     ulmWaystones.xml 里，交互逻辑在 ULWaystone.dll（见下面的 Class 属性）。
+
+		     v1.3.0 修复「放地上直接碎了 / 按 E 没反应 / 创造栏里每种有两个」
+
+		     ★ 真凶 · DestroyOnEvent（已实证）
+		     引擎 BlockGameEvent.OnBlockAdded 在 destroyOnEvent 为 true 时会直接调用
+		     DamageBlock 把方块打爆，也就是「放下即碎」，还带破碎音效和粒子。
+		     原版全部 22 个 Class="GameEvent" 方块（cursedgraveStone01~12、
+		     twitchHordeStone01 等）无一例外都写 DestroyOnEvent="false"，
+		     因为它们多数由脚本生成、不由玩家放置，这条路径的坑一直没暴露。
+		     本 MOD 早先给回城符写 true 想表达「一次性」，结果变成放置即碎，
+		     连按 E 蓄力的机会都没有。现在两个方块统一 false。
+
+		     ★ 顺带排除 · IsTerrainDecoration
+		     本方块 Extends="graveStone01"，而 UL 把 graveStone01 改成了
+		     Class="ULM_Decor,UndeadLegacy" + IsTerrainDecoration="true"。
+		     曾经怀疑这个「世界生成期地形装饰」标记会让玩家放下的方块被区块装饰
+		     系统回收，但数据不支持：ConfigsDump 里 314 个方块带该标记，其中 69 个
+		     同时是 CreativeMode="Player" 的玩家可放置方块（cntMedicineCabinetOpen、
+		     forge、ulmBladeTrap2，以及 ZZ_更多高价值物品重制版 的整套「XX放置」
+		     装饰方块），都工作正常；原版 cursedgraveStone* 也全部继承这个 true。
+		     所以这里刻意不覆盖它，保持与原版 GameEvent 方块完全一致。
+
+		     ★ 方块名加了 Place 后缀
+		     早先方块与物品同名（都叫 ulmWaystone / ulmRecallCharm），
+		     创造模式背包里会同时出现「方块条目」和「物品条目」两行，图标一模一样，
+		     看起来像每种复制了一份。现在方块改名为 ulmWaystonePlace /
+		     ulmRecallCharmPlace（跟 ZZ_更多高价值物品重制版 那套「XX放置」方块
+		     同一命名习惯），物品保持原名，配方产出也就不会有歧义。
+		     方块另外设 CreativeMode="None"，只从物品那一格拿。
+
+		     ★ 图标
+		     游戏给方块找图标的方式是「按方块名去 Data\ItemIcons\ 找同名 PNG」，
+		     ulmWaystonePlace 没有对应 PNG，图标就是空白。原版 cursedgraveStone*
+		     全部写了 CustomIcon="missingIcon" 兜底，正是同样原因。
+		     这里用 CustomIcon 指向竖立的墓碑图标，复用现成美术即可。
+		     v2.2.0 曾用 CustomIconTint / TintColor 给图标与模型染色，
+		     实机发现染出来的样子反而不像用户想要的墓碑，已撤掉，保持石头本色。
+
+		     ★ v3.3.0 起改为使用 CanPickup + TakeDelay（见下面属性处的长注释）
+		     v2.x 曾刻意不写 CanPickup，担心它追加的 take 命令会和 activate
+		     抢同一个交互键、让长按蓄力失效。原版工作台的做法证明这个担心是多余的：
+		     它同样给出两条指令，engine 的规则是「第一条给短按、其余给长按」，
+		     所以只要把拾取放在第二条（cmds[1]）并与短按的交互指令并存即可。
+		     放错了仍然可以用镐直接砸掉，Collide 已含 melee。
+		     ============================================================ -->
+		<block name="ulmWaystonePlace">
+			<property name="Extends" value="graveStone01" />
+			<property name="CreativeMode" value="None" />
+			<!-- v2.0.0：交互改由 ULWaystone.dll 的方块类接管，按 E 打开传送网络菜单。
+			     Class 写完整类型名 + 程序集名；它会覆盖 Extends 继承来的 ULM_Decor
+			     （亡灵遗产给 graveStone01 挂的类），所以按 E 不再走装饰方块那套
+			     「显示方块名 / 拾取」逻辑，而是转到我们自己的 OnBlockActivated。
+
+			     原来的 GameEvent / ActivateEvent / ActivateTime 三件套随之删除 ——
+			     那是 v1.3.0「长按 10 秒传送到领地石」的做法，现在改成菜单里挑目的地
+			     （v3.2.0 起菜单是 ULWaystone.dll 里的自绘窗口 WaystoneGui，
+			     Config\XUi\ 与 Config\gameevents.xml 已作为死代码一并删除）。
+			     DestroyOnEvent="false" 必须保留：引擎在它为 true 时会直接 DamageBlock
+			     把刚放下的方块打爆（v1.3.0 踩过的坑）。 -->
+			<property name="Class" value="ULWaystone.BlockULMWaystone,ULWaystone" />
+			<property name="DestroyOnEvent" value="false" />
+			<property name="StabilitySupport" value="false" />
+
+			<!-- ============================================================
+			     v2.2.0 两处根因修复（按 E 无反应 / 石碑躺着）
+
+			     ★ 真凶一：Collide 缺 sight（按 E 一直失效的原因）
+			     graveStone01 的 Collide 是 "movement,melee,bullet,arrow,rocket"，
+			     没有 sight。sight 是「玩家准星视线可命中」标志；缺了它方块根本
+			     无法被聚焦，屏幕上不出「按 E」提示，OnBlockActivated 永远不会
+			     被调用。这就是 v1.x、v2.0.0、v2.1.0 三版按 E 全部静默失效的原因
+			     （方块类本身加载正常，日志里 BlockULMWaystone.Init() 有输出）。
+			     对照 ConfigsDump：cntGunSafe、cntVendingMachine、cntATMSecure、
+			     全部 pallet 与 bodyBag 这些「确定能按 E」的容器都带 sight，
+			     而纯装饰方块一律不带。这里补上 sight。
+
+			     ★ 真凶二：选错了墓碑模型（石碑躺着的原因）
+			     graveStone01~04 是竖立的（圆顶石碑 / 方尖碑带底座 / 破损立石），
+			     graveStone05~08 是平铺在地上的墓板。v2.0.0 用了 08、v2.1.0 改用
+			     birdBathPlanter（鸟浴盆），所以看起来都不像立着的墓碑。
+			     Data\ItemIcons\graveStoneNN.png 就是各模型的渲染图，看一眼便知
+			     形状：graveStone01 正是竖立的圆顶墓碑。7DTD 方块模型朝向由 prefab
+			     自身决定，XML 里没有任何旋转属性（全库只有 ModelOffset 位移，
+			     YawRange/PitchRange 只是放置朝向限制），所以只能靠挑对 prefab。
+			     ============================================================ -->
+			<property name="Model" value="@:Entities/OutdoorDecor/graveStone01Prefab.prefab" />
+			<property name="Collide" value="sight,movement,melee,bullet,arrow,rocket" />
+			<property name="CustomIcon" value="graveStone01" />
+
+			<!-- ============================================================
+			     ★ 长按 E 拿起（v3.3.0）
+
+			     短按 E = 打开传送菜单，长按 E = 把石碑收回来。
+			     这一对是原版工作台的做法：BlockWorkstation..ctor 里的 cmds
+			     就是 {"open", "campfire"} + {"take", "hand"}，引擎只有看到
+			     take 条目的 activateTime 为正，才会把它变成「按住」提示，
+			     按住时长取自 TakeDelay —— ulmWorkstationMaster 用的是 2。
+			     C# 侧 BlockULMWaystone.BuildCommands() 读的就是这个属性。
+			     ============================================================ -->
+			<property name="CanPickup" value="true" />
+			<property name="TakeDelay" value="2" />
+
+			<property name="DescriptionKey" value="ulmWaystoneDesc" />
+			<property name="Group" value="Decor,Outdoor,Blocks" />
+			<property name="EconomicValue" value="8000" />
+			<property name="CarryWeight" value="20" />
+		</block>
+
+		<!-- ============================================================
+		     回城符方块：v1.4.0 起已删除
+
+		     回城符改回「手持道具、左键即用」（见 Config\items.xml），
+		     不再需要放置成方块，所以这里整块移除。
+		     删除是安全的：v1.3.0 之前它放下去就碎，从没在世界里留存过。
+		     ============================================================ -->
+
+	</append>
+
+</configs>

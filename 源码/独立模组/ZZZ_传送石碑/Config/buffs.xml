@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<configs>
+
+	<append xpath="/buffs">
+
+		<!-- ============================================================
+		     回城药水「使用瞬间」的中转 buff
+
+		     物品自己的 effect_group 只能挂 onSelfXXX 触发器，而实际执行传送
+		     必须写在 buff 里才跑得起来，所以用一个 0.5 秒的隐形 buff 当桥。
+		     跑完序列就自然过期，不会挂在 buff 栏上。
+
+		     ★ v2.2.0：修好自定义 action 的解析
+		     v2.1.0 写的是 action="ULMWaystoneRecall,ULWaystone"，游戏日志里留下
+		     两条决定性记录：
+		         WRN Type:ULMWaystoneRecall,ULWaystone was missing when we looked
+		             it up via Type.GetType()
+		         INF Unable to find class: MinEventActionULMWaystoneRecall,ULWaystone
+		     引擎解析 buff action 的流程是：先拿 XML 里的字符串原样调
+		     Type.GetType(<名字>,<程序集>)，失败再补前缀试
+		     Type.GetType("MinEventAction" + <名字>)。而 Type.GetType 不搜命名
+		     空间 —— 类实际全名是 ULWaystone.MinEventActionULMWaystoneRecall，
+		     两次都必然落空，于是回城药水完全不触发。亡灵遗产的
+		     action="ULM_NotifyMissingItem,UndeadLegacy" 能用，是因为它那些
+		     MinEventAction 类全在全局命名空间。所以本 MOD 的 action 类也移到
+		     全局命名空间，这里写全类名，第一次 Type.GetType 即命中。
+
+		     ★ v3.2.0：action 只认「设为家的石碑」，床的分支已删除
+		     v2.0.0 走的是 action="CallGameEvent" + TeleportToSpecial/Bedroll，
+		     在游戏里表现为「屏幕黑一下但人还在原地」：ActionTeleportToSpecial
+		     的 Bedroll 分支读到 EntityAlive.SpawnPoints 后先判断 Count，为 0 就
+		     直接 ret，而 SetScreenEffect 已经跑过了，所以只剩黑屏。
+		     v2.6.0 改成在 DLL 里自己读重生点，v3.1.0 又让「家」优先于床；
+		     实机反馈是「我在石碑上设了家，药水却把我送回床上」，所以 v3.2.0
+		     把床的分支整个删掉：只回家石碑，没设过家就回最早注册的石碑。
+		     ============================================================ -->
+		<buff name="ulmBuffRecallUse" hidden="true" remove_on_death="false" icon="ui_game_symbol_map">
+			<stack_type value="replace" />
+			<duration value="0.5" />
+			<effect_group>
+				<triggered_effect trigger="onSelfBuffStart" action="MinEventActionULMWaystoneRecall,ULWaystone" />
+			</effect_group>
+		</buff>
+
+	</append>
+
+</configs>

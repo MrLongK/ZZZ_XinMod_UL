@@ -1,0 +1,1346 @@
+[
+ {
+  "dll": "00-002_SnufkinSlotsBridge",
+  "kind": "AT.Method",
+  "type": "Block",
+  "member": "OnBlockDestroyedBy",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "00-002_SnufkinSlotsBridge",
+  "kind": "AT.Method",
+  "type": "Block",
+  "member": "OnBlockActivated",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "00-002_SnufkinSlotsBridge",
+  "kind": "AT.Method",
+  "type": "ItemActionUseOther",
+  "member": "ExecuteAction",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "00-002_SnufkinSlotsBridge",
+  "kind": "AT.Method",
+  "type": "XUiC_RecipeList",
+  "member": "CompareRecipeInfos",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "00-002_SnufkinSlotsBridge",
+  "kind": "AT.Method",
+  "type": "EntityVehicle",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "00-002_SnufkinSlotsBridge",
+  "kind": "AT.Method",
+  "type": "EntityAlive",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "00-002_SnufkinSlotsBridge",
+  "kind": "HP",
+  "type": "Block",
+  "member": "OnBlockDestroyedBy",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "00-002_SnufkinSlotsBridge",
+  "kind": "HP",
+  "type": "Block",
+  "member": "OnBlockActivated",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "00-002_SnufkinSlotsBridge",
+  "kind": "HP",
+  "type": "ItemActionUseOther",
+  "member": "ExecuteAction",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "00-002_SnufkinSlotsBridge",
+  "kind": "HP",
+  "type": "XUiC_RecipeList",
+  "member": "CompareRecipeInfos",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "00-002_SnufkinSlotsBridge",
+  "kind": "HP",
+  "type": "EntityVehicle",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "00-003_ULBroadcastLink",
+  "kind": "AT.Method",
+  "type": "XUiController",
+  "member": "OnClose",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "01-001_XinStorageNet",
+  "kind": "HP",
+  "type": "ItemActionRepair",
+  "member": "RemoveRequiredResource",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "01-001_XinStorageNet",
+  "kind": "HP",
+  "type": "ItemActionRepair",
+  "member": "canRemoveRequiredItem",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "01-001_XinStorageNet",
+  "kind": "HP",
+  "type": "ItemActionRepair",
+  "member": "removeRequiredItem",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "01-001_XinStorageNet",
+  "kind": "HP",
+  "type": "ItemActionEntryRepair",
+  "member": "RefreshEnabled",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "01-001_XinStorageNet",
+  "kind": "HP",
+  "type": "ItemActionEntryRepair",
+  "member": "OnActivated",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "01-001_XinStorageNet",
+  "kind": "HP",
+  "type": "XUiC_LootWindow",
+  "member": "SetTileEntityChest",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "01-001_XinStorageNet",
+  "kind": "HP",
+  "type": "GUIWindowManager",
+  "member": "CloseAllOpenWindows",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "01-001_XinStorageNet",
+  "kind": "HP",
+  "type": "XUiC_ContainerStandardControls",
+  "member": "Init",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "01-001_XinStorageNet",
+  "kind": "HP",
+  "type": "XUiC_ContainerStandardControls",
+  "member": "OnOpen",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-001_Hub",
+  "kind": "HP",
+  "type": "vp_Input",
+  "member": "GetButtonAny",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-001_Hub",
+  "kind": "HP",
+  "type": "vp_Input",
+  "member": "GetButton",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-001_Hub",
+  "kind": "HP",
+  "type": "vp_Input",
+  "member": "GetButtonDown",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-001_Hub",
+  "kind": "HP",
+  "type": "vp_Input",
+  "member": "GetButtonUp",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-001_Hub",
+  "kind": "HP",
+  "type": "XUi",
+  "member": "OnUpdateInput",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-001_Hub",
+  "kind": "HP",
+  "type": "EntityPlayerLocal",
+  "member": "MoveByInput",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-001_Hub",
+  "kind": "HP",
+  "type": "PlayerMoveController",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-001_Hub",
+  "kind": "HP",
+  "type": "SoftCursor",
+  "member": "SetVisible",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-001_Hub",
+  "kind": "HP",
+  "type": "SoftCursor",
+  "member": "SetCursorHidden",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-001_Hub",
+  "kind": "HP",
+  "type": "vp_FPInput",
+  "member": "UpdateCursorLock",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-001_Hub",
+  "kind": "HP",
+  "type": "NGuiAction",
+  "member": "OnClick",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-001_Hub",
+  "kind": "HP",
+  "type": "EntityPlayerLocal",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-002_AlwaysMiniMap",
+  "kind": "AT.Method",
+  "type": "XUiFromXml",
+  "member": "loadWindows",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-003_CombatForecast",
+  "kind": "AT.Method",
+  "type": "MinEffectGroup",
+  "member": "ModifyValue",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-004_CorpseCleanup",
+  "kind": "HP",
+  "type": "XUiC_LootWindowGroup",
+  "member": "OnClose",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-004_CorpseCleanup",
+  "kind": "HP",
+  "type": "EntityPlayerLocal",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-005_EntityLod",
+  "kind": "HP",
+  "type": "EntityAlive",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-005_EntityLod",
+  "kind": "HP",
+  "type": "EAIManager",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-006_POIInfoHUDFix",
+  "kind": "HP",
+  "type": "POIInfoDisplayComponent",
+  "member": "OnGUI",
+  "type_ok": false,
+  "member_ok": true
+ },
+ {
+  "dll": "02-008_ZZZ_品质颜色修复",
+  "kind": "AT.Method",
+  "type": "QualityInfo",
+  "member": "Add",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-008_ZZZ_品质颜色修复",
+  "kind": "AT.Method",
+  "type": "QualityInfoAddPatch",
+  "member": "Prefix",
+  "type_ok": false,
+  "member_ok": true
+ },
+ {
+  "dll": "02-008_ZZZ_品质颜色修复",
+  "kind": "AT.Field",
+  "type": "QualityInfo",
+  "member": "qualityColors",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "02-008_ZZZ_品质颜色修复",
+  "kind": "AT.Field",
+  "type": "QualityInfo",
+  "member": "hexColors",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-001_TraderOverhaul",
+  "kind": "AT.Field",
+  "type": "EntityTrader",
+  "member": "distanceIndices",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-001_TraderOverhaul",
+  "kind": "HP",
+  "type": "EntityAlive",
+  "member": "checkForTeleportOutOfTraderArea",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-001_TraderOverhaul",
+  "kind": "HP",
+  "type": "TraderData",
+  "member": "GetPrimaryItemCount",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-001_TraderOverhaul",
+  "kind": "HP",
+  "type": "XUiM_Trader",
+  "member": "GetBuyPrice",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-001_TraderOverhaul",
+  "kind": "HP",
+  "type": "QuestJournal",
+  "member": "FailAllActivatedQuests",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-001_TraderOverhaul",
+  "kind": "HP",
+  "type": "PlayerMoveController",
+  "member": "findSpawnPosition",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-001_TraderOverhaul",
+  "kind": "HP",
+  "type": "EntityPlayerLocal",
+  "member": "AfterPlayerRespawn",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-001_TraderOverhaul",
+  "kind": "HP",
+  "type": "GameUtils",
+  "member": "CalcDuskDawnHours",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-001_TraderOverhaul",
+  "kind": "HP",
+  "type": "EntityTrader",
+  "member": "PopulateActiveQuests",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-001_TraderOverhaul",
+  "kind": "HP",
+  "type": "EntityTrader",
+  "member": "ClearActiveQuests",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-001_TraderOverhaul",
+  "kind": "HP",
+  "type": "EntityTrader",
+  "member": "PopulateActiveQuests",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-001_TraderOverhaul",
+  "kind": "HP",
+  "type": "Entity",
+  "member": "PlayOneShot",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-001_TraderOverhaul",
+  "kind": "HP",
+  "type": "TraderManager",
+  "member": "TraderInventoryRequested",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-002_TraderQuickSell",
+  "kind": "HP",
+  "type": "XUiC_ItemActionList",
+  "member": "SetCraftingActionList",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-002_TraderQuickSell",
+  "kind": "HP",
+  "type": "XUiC_ItemActionList",
+  "member": "AddActionListEntry",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-002_TraderSellAll",
+  "kind": "HP",
+  "type": "ItemClass",
+  "member": "Init",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-002_TraderSellAll",
+  "kind": "HP",
+  "type": "Block",
+  "member": "Init",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-003_TraderTuner",
+  "kind": "AT.PropertyGetter",
+  "type": "XUiController",
+  "member": "xui",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-003_TraderTuner",
+  "kind": "AT.Field",
+  "type": "XUiC_TraderWindow",
+  "member": "category",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-003_TraderTuner",
+  "kind": "AT.Method",
+  "type": "XUiC_TraderWindow",
+  "member": "SetCategory",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-004_XinVendingMachine",
+  "kind": "HP",
+  "type": "XUiM_Trader",
+  "member": "GetBuyPrice",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-004_XinVendingMachine",
+  "kind": "HP",
+  "type": "ItemActionEntryPurchase",
+  "member": "OnActivated",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-004_XinVendingMachine",
+  "kind": "HP",
+  "type": "ItemActionEntryPurchase",
+  "member": "RefreshEnabled",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-004_XinVendingMachine",
+  "kind": "HP",
+  "type": "XUiC_TraderWindow",
+  "member": "OnClose",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-007_TraderStageProgressBoost",
+  "kind": "HP",
+  "type": "EntityPlayer",
+  "member": "GetTraderStage",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Method",
+  "type": "XUiC_ItemStack",
+  "member": "OnHovered",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Method",
+  "type": "XUiC_ItemInfoWindow",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Method",
+  "type": "ItemActionEntrySell",
+  "member": "OnActivated",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Field",
+  "type": "XUiC_ItemStack",
+  "member": "itemStack",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Property",
+  "type": "XUiC_ItemStack",
+  "member": "StackLocation",
+  "type_ok": true,
+  "member_ok": false
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Property",
+  "type": "XUiC_ItemStack",
+  "member": "SlotNumber",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Property",
+  "type": "XUiC_ItemStack",
+  "member": "UserLockedSlot",
+  "type_ok": true,
+  "member_ok": false
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Property",
+  "type": "XUiC_ItemStack",
+  "member": "StackLock",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Property",
+  "type": "XUiC_ItemStack",
+  "member": "InfoWindow",
+  "type_ok": true,
+  "member_ok": false
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Property",
+  "type": "XUiC_ItemInfoWindow",
+  "member": "HoverEntry",
+  "type_ok": true,
+  "member_ok": false
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Field",
+  "type": "XUiC_ItemInfoWindow",
+  "member": "BuySellCounter",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Property",
+  "type": "XUiC_Counter",
+  "member": "Count",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Property",
+  "type": "XUiController",
+  "member": "xui",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Field",
+  "type": "XUi",
+  "member": "Trader",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Field",
+  "type": "XUiM_Trader",
+  "member": "Trader",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Property",
+  "type": "XUi",
+  "member": "playerUI",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Property",
+  "type": "Inventory",
+  "member": "holdingItemIdx",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "03-008_XinTraderHoverSell",
+  "kind": "AT.Method",
+  "type": "GUIWindowManager",
+  "member": "IsInputActive",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-001_WeaponQoL",
+  "kind": "HP",
+  "type": "EntityAlive",
+  "member": "DamageEntity",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-001_WeaponQoL",
+  "kind": "HP",
+  "type": "ItemActionRanged",
+  "member": "ExecuteAction",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-001_WeaponQoL",
+  "kind": "HP",
+  "type": "ItemActionRanged",
+  "member": "ReloadSuccess",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-002_AimReloadQoL",
+  "kind": "HP",
+  "type": "ItemActionAttack",
+  "member": "SetupRadial",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-002_AimReloadQoL",
+  "kind": "HP",
+  "type": "ItemActionRanged",
+  "member": "IsAimingGunPossible",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-003_EmptyReloadQoL",
+  "kind": "HP",
+  "type": "ItemActionRanged",
+  "member": "ExecuteAction",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-003_EmptyReloadQoL",
+  "kind": "HP",
+  "type": "Entity",
+  "member": "PlayOneShot",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-004_AutoMagRefill",
+  "kind": "HP",
+  "type": "GameManager",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-004_AutoMagRefill",
+  "kind": "HP",
+  "type": "ItemActionRanged",
+  "member": "ReloadGun",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-004_AutoMagRefill",
+  "kind": "HP",
+  "type": "ItemActionRanged",
+  "member": "ReloadSuccess",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-005_AmmoSaver",
+  "kind": "HP",
+  "type": "ItemActionRanged",
+  "member": "ConsumeAmmo",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-006_TriggerSemantics",
+  "kind": "HP",
+  "type": "ItemActionRanged",
+  "member": "ExecuteAction",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-007_DoubleTapBurst",
+  "kind": "HP",
+  "type": "ItemActionRanged",
+  "member": "ExecuteAction",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-008_BetterHit",
+  "kind": "HP",
+  "type": "EntityAlive",
+  "member": "ProcessDamageResponseLocal",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-008_BetterHit",
+  "kind": "HP",
+  "type": "EntityHuman",
+  "member": "DamageEntity",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-010_XinEnchVuln",
+  "kind": "HP",
+  "type": "EntityAlive",
+  "member": "DamageEntity",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "04-010_XinEnchVuln",
+  "kind": "HP",
+  "type": "EntityAlive",
+  "member": "DamageEntity",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-002_ULParallelPowered",
+  "kind": "HP",
+  "type": "TileEntityULM_PoweredStation",
+  "member": "HandleRecipeQueue",
+  "type_ok": false,
+  "member_ok": true
+ },
+ {
+  "dll": "05-002_ULParallelPowered",
+  "kind": "HP",
+  "type": "XUiC_ULM_PoweredCraftingQueue",
+  "member": "Update",
+  "type_ok": false,
+  "member_ok": true
+ },
+ {
+  "dll": "05-002_ULParallelPowered",
+  "kind": "HP",
+  "type": "XUiC_ULM_PoweredCraftingQueue",
+  "member": "ResumeCrafting",
+  "type_ok": false,
+  "member_ok": true
+ },
+ {
+  "dll": "05-002_ULParallelPowered",
+  "kind": "HP",
+  "type": "XUiC_ULM_PoweredCraftingQueue",
+  "member": "HaltCrafting",
+  "type_ok": false,
+  "member_ok": true
+ },
+ {
+  "dll": "05-002_ULParallelPowered",
+  "kind": "HP",
+  "type": "XUiC_ULM_PoweredRecipeStack",
+  "member": "Update",
+  "type_ok": false,
+  "member_ok": true
+ },
+ {
+  "dll": "05-002_ULParallelPowered",
+  "kind": "HP",
+  "type": "XUiC_ULM_PoweredRecipeStack",
+  "member": "SetRecipe",
+  "type_ok": false,
+  "member_ok": true
+ },
+ {
+  "dll": "05-002_ULParallelPowered",
+  "kind": "HP",
+  "type": "XUiC_ULM_PoweredRecipeStack",
+  "member": "CopyTo",
+  "type_ok": false,
+  "member_ok": true
+ },
+ {
+  "dll": "05-003_AutoFuel",
+  "kind": "AT.Field",
+  "type": "TileEntityForge",
+  "member": "fuel",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-003_AutoFuel",
+  "kind": "AT.Field",
+  "type": "TileEntityForge",
+  "member": "fuelInForgeInTicks",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-003_AutoFuel",
+  "kind": "AT.Field",
+  "type": "TileEntityForge",
+  "member": "fuelInStorageInTicks",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-003_AutoFuel",
+  "kind": "AT.Field",
+  "type": "TileEntityForge",
+  "member": "metalInForge",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-003_AutoFuel",
+  "kind": "AT.Field",
+  "type": "TileEntityForge",
+  "member": "input",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-003_AutoFuel",
+  "kind": "AT.Field",
+  "type": "TileEntityForge",
+  "member": "mold",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-003_AutoFuel",
+  "kind": "AT.Field",
+  "type": "TileEntityRechargeableLight",
+  "member": "timeLeft",
+  "type_ok": false,
+  "member_ok": true
+ },
+ {
+  "dll": "05-003_AutoFuel",
+  "kind": "AT.Field",
+  "type": "TileEntityRechargeableLight",
+  "member": "enabled",
+  "type_ok": false,
+  "member_ok": true
+ },
+ {
+  "dll": "05-003_AutoFuel",
+  "kind": "AT.Field",
+  "type": "TileEntity",
+  "member": "block",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-003_AutoFuel",
+  "kind": "HP",
+  "type": "TileEntityForge",
+  "member": "UpdateTick",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-003_AutoFuel",
+  "kind": "HP",
+  "type": "TileEntityRechargeableLight",
+  "member": "UpdateTick",
+  "type_ok": false,
+  "member_ok": true
+ },
+ {
+  "dll": "05-003_AutoFuel",
+  "kind": "HP",
+  "type": "TileEntityWorkstation",
+  "member": "UpdateTick",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-003_AutoFuel",
+  "kind": "HP",
+  "type": "TileEntityPoweredRangedTrap",
+  "member": "DecrementAmmo",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-003_AutoFuel",
+  "kind": "HP",
+  "type": "EntityTurret",
+  "member": "OnUpdateEntity",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-006_XinAcidGrowth",
+  "kind": "HP",
+  "type": "EntityAlive",
+  "member": "damageEntityLocal",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-006_XinAcidGrowth",
+  "kind": "HP",
+  "type": "EntityAlive",
+  "member": "OnUpdateLive",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-006_XinAcidGrowth",
+  "kind": "HP",
+  "type": "EntityAlive",
+  "member": "SetDead",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-006_XinAcidGrowth",
+  "kind": "HP",
+  "type": "EntityAlive",
+  "member": "OnEntityUnload",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "05-006_XinAcidGrowth",
+  "kind": "HP",
+  "type": "ItemActionAttack",
+  "member": "Hit",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-001_AlwaysLoot",
+  "kind": "AT.Method",
+  "type": "LootContainer",
+  "member": "Spawn",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-002_XinLootPickup",
+  "kind": "HP",
+  "type": "EntityPlayerLocal",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-004_XinQuestCooldown",
+  "kind": "HP",
+  "type": "QuestJournal",
+  "member": "AddPOIToTraderData",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-004_XinQuestCooldown",
+  "kind": "HP",
+  "type": "QuestJournal",
+  "member": "AddPOIToTraderData",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-004_XinQuestCooldown",
+  "kind": "HP",
+  "type": "DynamicPrefabDecorator",
+  "member": "ValidPrefabForQuest",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-004_XinQuestCooldown",
+  "kind": "HP",
+  "type": "EntityTrader",
+  "member": "PopulateActiveQuests",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-004_XinQuestCooldown",
+  "kind": "HP",
+  "type": "LootContainer",
+  "member": "GetRewardItem",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-006_XinSleeperFix",
+  "kind": "HP",
+  "type": "QuestEventManager",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-007_XinTaskDots",
+  "kind": "AT.Field",
+  "type": "ObjectiveEntityKill",
+  "member": "entityNames",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-007_XinTaskDots",
+  "kind": "AT.Field",
+  "type": "ObjectiveEntityKill",
+  "member": "targetTags",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-007_XinTaskDots",
+  "kind": "HP",
+  "type": "EntityPlayerLocal",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-007_XinTaskDots",
+  "kind": "HP",
+  "type": "QuestJournal",
+  "member": "AddQuest",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-008_XinVehicleGrip",
+  "kind": "AT.Method",
+  "type": "EntityVehicle",
+  "member": "SetWheelsForces",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-009_XinVehicleSteering",
+  "kind": "AT.Method",
+  "type": "EntityVehicle",
+  "member": "UpdateWheelsSteering",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-009_XinVehicleSteering",
+  "kind": "AT.Field",
+  "type": "EntityVehicle",
+  "member": "isTurnTowardsLook",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-011_XinBloodMoonCareer",
+  "kind": "HP",
+  "type": "QuestEventManager",
+  "member": "EntityKilled",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-011_XinBloodMoonCareer",
+  "kind": "HP",
+  "type": "EntityAlive",
+  "member": "DamageEntity",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-011_XinBloodMoonCareer",
+  "kind": "HP",
+  "type": "ItemActionRanged",
+  "member": "ExecuteAction",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-011_XinBloodMoonCareer",
+  "kind": "HP",
+  "type": "EntityAlive",
+  "member": "SetAttackTarget",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-011_XinBloodMoonCareer",
+  "kind": "HP",
+  "type": "ItemActionEntryPurchase",
+  "member": "OnActivated",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "06-011_XinBloodMoonCareer",
+  "kind": "HP",
+  "type": "ItemActionEntrySell",
+  "member": "OnActivated",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "07-002_AutoEatDrink",
+  "kind": "HP",
+  "type": "EntityPlayerLocal",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "07-004_ParallelCrafting",
+  "kind": "AT.Field",
+  "type": "TileEntity",
+  "member": "bUserAccessing",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "07-004_ParallelCrafting",
+  "kind": "AT.Field",
+  "type": "TileEntityWorkstation",
+  "member": "queue",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "07-004_ParallelCrafting",
+  "kind": "AT.Field",
+  "type": "TileEntityWorkstation",
+  "member": "isModuleUsed",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "07-004_ParallelCrafting",
+  "kind": "AT.Field",
+  "type": "TileEntityWorkstation",
+  "member": "isBurning",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "07-004_ParallelCrafting",
+  "kind": "AT.Field",
+  "type": "TileEntityWorkstation",
+  "member": "output",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "07-004_ParallelCrafting",
+  "kind": "AT.Field",
+  "type": "XUiC_CraftingQueue",
+  "member": "queueItems",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "07-004_ParallelCrafting",
+  "kind": "HP",
+  "type": "TileEntityWorkstation",
+  "member": "HandleRecipeQueue",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "07-004_ParallelCrafting",
+  "kind": "HP",
+  "type": "XUiC_CraftingQueue",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "07-005_StackGestures",
+  "kind": "AT.Method",
+  "type": "XUiC_ItemStack",
+  "member": "HandleDropOne",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "07-005_StackGestures",
+  "kind": "AT.Method",
+  "type": "XUiC_ItemStack",
+  "member": "HandleClickComplete",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "07-005_StackGestures",
+  "kind": "AT.Field",
+  "type": "XUiC_ItemStack",
+  "member": "SlotChangedEvent",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "07-005_StackGestures",
+  "kind": "HP",
+  "type": "XUiC_ItemStack",
+  "member": "Update",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "07-006_XinModGuard",
+  "kind": "HP",
+  "type": "XUiC_ItemPartStack",
+  "member": "CanSwap",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "08-001_XinBank",
+  "kind": "HP",
+  "type": "DialogActionTrader",
+  "member": "PerformAction",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "08-001_XinBank",
+  "kind": "HP",
+  "type": "XUiC_DialogStatementWindow",
+  "member": "GetBindingValueInternal",
+  "type_ok": true,
+  "member_ok": true
+ },
+ {
+  "dll": "08-001_XinBank",
+  "kind": "HP",
+  "type": "XUiC_DialogWindowGroup",
+  "member": "RefreshDialog",
+  "type_ok": true,
+  "member_ok": true
+ }
+]

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+	<append xpath="/buffs">
+	<buff name="xin_debuff_vuln_zombie" name_key="xin_debuff_vuln_zombie" description_key="xin_debuff_vuln_zombie_desc" icon="ui_game_symbol_skull" icon_color="255,80,80">
+		<damage_type value="stun"/><stack_type value="replace"/><duration value="4"/><display_value value="duration"/>
+		<effect_group>
+			<passive_effect name="PhysicalDamageResist" operation="perc_add" value="-0.25" duration="0,4"/>
+		</effect_group>
+	</buff>
+	<buff name="xin_debuff_vuln_animal" name_key="xin_debuff_vuln_animal" description_key="xin_debuff_vuln_animal_desc" icon="ui_game_symbol_skull" icon_color="255,80,80">
+		<damage_type value="stun"/><stack_type value="replace"/><duration value="4"/><display_value value="duration"/>
+		<effect_group>
+			<passive_effect name="PhysicalDamageResist" operation="perc_add" value="-0.25" duration="0,4"/>
+		</effect_group>
+	</buff>
+	<buff name="xin_debuff_vuln_giant" name_key="xin_debuff_vuln_giant" description_key="xin_debuff_vuln_giant_desc" icon="ui_game_symbol_skull" icon_color="255,80,80">
+		<damage_type value="stun"/><stack_type value="replace"/><duration value="4"/><display_value value="duration"/>
+		<effect_group>
+			<passive_effect name="PhysicalDamageResist" operation="perc_add" value="-0.30" duration="0,4"/>
+		</effect_group>
+	</buff>
+	<buff name="xin_debuff_vuln_boss" name_key="xin_debuff_vuln_boss" description_key="xin_debuff_vuln_boss_desc" icon="ui_game_symbol_skull" icon_color="255,80,80">
+		<damage_type value="stun"/><stack_type value="replace"/><duration value="4"/><display_value value="duration"/>
+		<effect_group>
+			<passive_effect name="PhysicalDamageResist" operation="perc_add" value="-0.35" duration="0,4"/>
+		</effect_group>
+	</buff>
+	<buff name="xin_debuff_execute" name_key="xin_debuff_execute" description_key="xin_debuff_execute_desc" icon="ui_game_symbol_skull" icon_color="255,80,80">
+		<damage_type value="stun"/><stack_type value="replace"/><duration value="3"/><display_value value="duration"/>
+		<effect_group>
+			<passive_effect name="PhysicalDamageResist" operation="perc_add" value="-0.50" duration="0,3"/>
+		</effect_group>
+	</buff>
+	<buff name="xin_debuff_poison" name_key="xin_debuff_poison" description_key="xin_debuff_poison_desc" icon="ui_game_symbol_skull" icon_color="255,80,80">
+		<damage_type value="stun"/><stack_type value="replace"/><duration value="5"/><display_value value="duration"/>
+		<effect_group>
+			<passive_effect name="HealthChangeOT" operation="perc_add" value="-0.6" duration="0,5"/>
+		</effect_group>
+	</buff>
+	<buff name="xin_buff_onslaught" name_key="xin_buff_onslaught" description_key="xin_buff_onslaught_desc" icon="ui_game_symbol_hand" icon_color="120,255,120">
+		<stack_type value="replace"/><duration value="5"/><display_value value="duration"/>
+		<effect_group>
+			<passive_effect name="AttacksPerMinute" operation="perc_add" value="0.25"/>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.15"/>
+		</effect_group>
+	</buff>
+	<buff name="xin_buff_stamina_refill" name_key="xin_buff_stamina_refill" description_key="xin_buff_stamina_refill_desc" icon="ui_game_symbol_hand" icon_color="120,255,120">
+		<stack_type value="replace"/><duration value="1"/><display_value value="duration"/>
+		<effect_group>
+			<passive_effect name="StaminaChangeOT" operation="base_add" value="40"/>
+		</effect_group>
+	</buff>
+	<buff name="xin_buff_soulharvest" name_key="xin_buff_soulharvest" description_key="xin_buff_soulharvest_desc" icon="ui_game_symbol_hand" icon_color="120,255,120">
+		<stack_type value="replace"/><duration value="45"/><display_value value="duration"/>
+		<effect_group>
+			<passive_effect name="EntityDamage" operation="perc_add" value="0.02"/>
+		</effect_group>
+	</buff>
+	</append>
+</configs>

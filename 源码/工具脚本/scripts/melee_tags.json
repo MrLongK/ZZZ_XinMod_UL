@@ -1,0 +1,605 @@
+{
+ "vanilla_total": 1380,
+ "merged_total": 1776,
+ "melee_total": 108,
+ "weapon_with_melee": [
+  {
+   "name": "meleeHandAnimalBear",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandAnimalBeeSwarm",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandAnimalCoyote",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandAnimalDireWolf",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandAnimalInsectSwarm",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandAnimalLittleBear",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandAnimalMountainLion",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandAnimalSnake",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandAnimalWolf",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandAnimalZombieBear",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandAnimalZombieDog",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandAnimalZombieVulture",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandAnimalZombieVultureRadiated",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandBossGrace",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandMaster",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandPlayer",
+   "tags": "blunt,melee,grunting,light,perkFlurryOfFortitude,attFortitude,perkBrawler"
+  },
+  {
+   "name": "meleeHandZombie02",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombie02Feral",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieBoar",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieBurning",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieBurningCrawler",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieBurningFeral",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieChuck",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieChuckCharged",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieChuckFeral",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieChuckInfernal",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieCop",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieCopFeral",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieCopRadiated",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieDemolition",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieHazMat",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieHazMatFeral",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombiePartyGirl",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombiePartyGirlFeral",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieRancher",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieRancherCharged",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieRancherFeral",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieRancherInfernal",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieStrong",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieStrongFeral",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieTest",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieWorker",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandZombieWorkerFeral",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandzombieMutated",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandzombieMutatedCharged",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandzombieMutatedFeral",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandzombieMutatedInfernal",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeHandzombieMutatedRadiated",
+   "tags": "blunt,melee,light,perkFlurryOfFortitude"
+  },
+  {
+   "name": "meleeToolAxeT1IronFireaxe",
+   "tags": "melee,toolAxe,tool,axe,toolButcher,grunting,medium,longShaft,perkTheHuntsman"
+  },
+  {
+   "name": "meleeToolAxeT2SteelAxe",
+   "tags": "melee,tool,axe,toolAxe,toolButcher,grunting,medium,longShaft,perkTheHuntsman"
+  },
+  {
+   "name": "meleeToolAxeT3Chainsaw",
+   "tags": "tool,melee,weapon,chainsaw,toolAxe,toolSaw,toolButcher,motorTool,heavy"
+  },
+  {
+   "name": "meleeToolFlashlight02",
+   "tags": "tool,melee,blunt,grunting,light,noMods,hasCharges,interruptible,meleeToolFlashlight02"
+  },
+  {
+   "name": "meleeToolHammerOfGodAdmin",
+   "tags": "melee,light,tool,attStrength,perkMiner69r,perkMotherLode,admin,noMods"
+  },
+  {
+   "name": "meleeToolPickT1IronPickaxe",
+   "tags": "melee,tool,pickaxe,grunting,medium,longShaft,miningTool"
+  },
+  {
+   "name": "meleeToolPickT2SteelPickaxe",
+   "tags": "melee,tool,pickaxe,grunting,medium,longShaft,miningTool"
+  },
+  {
+   "name": "meleeToolPickT3Auger",
+   "tags": "melee,tool,shovel,heavy,motorTool"
+  },
+  {
+   "name": "meleeToolRepairT0StoneAxe",
+   "tags": "melee,tool,axe,toolAxe,toolButcher,grunting,medium,longShaft,perkTheHuntsman"
+  },
+  {
+   "name": "meleeToolRepairT0TazasStoneAxe",
+   "tags": "melee,toolAxe,tool,axe,light,longShaft,tazas,perkTheHuntsman,toolButcher"
+  },
+  {
+   "name": "meleeToolRepairT1ClawHammer",
+   "tags": "melee,tool,repairTool,light"
+  },
+  {
+   "name": "meleeToolSalvageT1Wrench",
+   "tags": "tool,melee,blunt,light,salvageTool"
+  },
+  {
+   "name": "meleeToolSalvageT2Ratchet",
+   "tags": "tool,melee,blunt,light,salvageTool"
+  },
+  {
+   "name": "meleeToolSalvageT3ImpactDriver",
+   "tags": "tool,melee,blunt,light,salvageTool,canHaveCosmetic"
+  },
+  {
+   "name": "meleeToolSalvageWrenchAdmin",
+   "tags": "blunt,melee,grunting,light,tool,attPerception,perkSalvageOperations,admin,noMods"
+  },
+  {
+   "name": "meleeToolShovelT0StoneShovel",
+   "tags": "melee,tool,shovel,grunting,medium,longShaft"
+  },
+  {
+   "name": "meleeToolShovelT1IronShovel",
+   "tags": "melee,tool,shovel,grunting,medium,longShaft"
+  },
+  {
+   "name": "meleeToolShovelT2SteelShovel",
+   "tags": "melee,tool,shovel,grunting,medium,longShaft"
+  },
+  {
+   "name": "meleeToolTorch",
+   "tags": "tool,weapon,melee,blunt,heldTorch,noMods"
+  },
+  {
+   "name": "meleeWpnBatonT0PipeBaton",
+   "tags": "weapon,melee,blunt,baton,grunting,light,noStunEffect,perkElectrocutioner"
+  },
+  {
+   "name": "meleeWpnBatonT2StunBaton",
+   "tags": "weapon,melee,blunt,baton,grunting,light,perkElectrocutioner,energyWeapon,meleeWpnBatonT2StunBaton,hasCharges"
+  },
+  {
+   "name": "meleeWpnBladeT0BoneKnife",
+   "tags": "weapon,melee,blade,knife,grunting,light,perkDeepCuts,perkTheHuntsman,toolButcher"
+  },
+  {
+   "name": "meleeWpnBladeT1CandyKnife",
+   "tags": "weapon,melee,blade,knife,grunting,light,perkDeepCuts,perkTheHuntsman,toolButcher"
+  },
+  {
+   "name": "meleeWpnBladeT1HuntingKnife",
+   "tags": "weapon,melee,blade,knife,grunting,light,perkDeepCuts,perkTheHuntsman,toolButcher,canHaveCosmetic"
+  },
+  {
+   "name": "meleeWpnBladeT3Machete",
+   "tags": "weapon,melee,blade,machete,grunting,light,longShaft,perkDeepCuts,perkTheHuntsman,toolButcher"
+  },
+  {
+   "name": "meleeWpnClubT0WoodenClub",
+   "tags": "weapon,melee,blunt,club,grunting,light,longShaft"
+  },
+  {
+   "name": "meleeWpnClubT1BaseballBat",
+   "tags": "weapon,melee,blunt,club,grunting,light,longShaft"
+  },
+  {
+   "name": "meleeWpnClubT1CandyClub",
+   "tags": "weapon,melee,blunt,club,grunting,light,longShaft"
+  },
+  {
+   "name": "meleeWpnClubT3SteelClub",
+   "tags": "weapon,melee,blunt,club,grunting,light,longShaft"
+  },
+  {
+   "name": "meleeWpnKnucklesT0LeatherKnuckles",
+   "tags": "weapon,melee,blunt,knuckles,grunting,light"
+  },
+  {
+   "name": "meleeWpnKnucklesT1IronKnuckles",
+   "tags": "weapon,melee,blunt,knuckles,grunting,light"
+  },
+  {
+   "name": "meleeWpnKnucklesT3SteelKnuckles",
+   "tags": "weapon,melee,blunt,knuckles,grunting,light"
+  },
+  {
+   "name": "meleeWpnSledgeT0StoneSledgehammer",
+   "tags": "weapon,melee,blunt,sledge,grunting,heavy,longShaft"
+  },
+  {
+   "name": "meleeWpnSledgeT1IronSledgehammer",
+   "tags": "weapon,melee,blunt,sledge,grunting,heavy,longShaft"
+  },
+  {
+   "name": "meleeWpnSledgeT3SteelSledgehammer",
+   "tags": "weapon,melee,blunt,sledge,grunting,heavy,longShaft"
+  },
+  {
+   "name": "meleeWpnSpearT0StoneSpear",
+   "tags": "weapon,melee,polearm,spear,grunting,medium,longShaft"
+  },
+  {
+   "name": "meleeWpnSpearT1IronSpear",
+   "tags": "weapon,melee,polearm,spear,grunting,medium,longShaft"
+  },
+  {
+   "name": "meleeWpnSpearT3SteelSpear",
+   "tags": "weapon,melee,polearm,spear,grunting,medium,longShaft"
+  }
+ ],
+ "no_melee": [
+  {
+   "name": "meleeToolBlockReplaceTool",
+   "tags": "tool,noMods"
+  },
+  {
+   "name": "meleeToolPaintTool",
+   "tags": "tool,noMods"
+  },
+  {
+   "name": "meleeToolPaintToolAdmin",
+   "tags": "admin,noMods"
+  },
+  {
+   "name": "meleeToolRepairT3Nailgun",
+   "tags": "tool,ranged,pistol,nailgun,repairTool,noMods"
+  },
+  {
+   "name": "meleeToolWireTool",
+   "tags": "tool,noMods"
+  },
+  {
+   "name": "meleeHandZombie01",
+   "tags": "zombieHand"
+  },
+  {
+   "name": "meleeHandZombieBalancingDummy",
+   "tags": "zombieHand"
+  },
+  {
+   "name": "meleeHandZombieBurningCharged",
+   "tags": "zombieHand"
+  },
+  {
+   "name": "meleeHandZombieBurningInfernal",
+   "tags": "zombieHand"
+  },
+  {
+   "name": "meleeHandZombieCharged",
+   "tags": "zombieHand"
+  },
+  {
+   "name": "meleeHandZombieFeral",
+   "tags": "zombieHand"
+  },
+  {
+   "name": "meleeHandZombieInfernal",
+   "tags": "zombieHand"
+  },
+  {
+   "name": "meleeHandZombieShort",
+   "tags": "zombieHand"
+  },
+  {
+   "name": "meleeHandZombieShortFeral",
+   "tags": "zombieHand"
+  },
+  {
+   "name": "meleeToolAllSteelParts",
+   "tags": "parts,harvestingSkill,repairingSkill,salvagingSkill"
+  },
+  {
+   "name": "meleeToolAxeT3ChainsawParts",
+   "tags": "parts,harvestingSkill,repairingSkill,salvagingSkill"
+  },
+  {
+   "name": "meleeWpnBatonT2StunBatonParts",
+   "tags": "parts,roboticsSkill"
+  },
+  {
+   "name": "meleeWpnBladeT3MacheteParts",
+   "tags": "parts,bladeSkill"
+  },
+  {
+   "name": "meleeWpnClubT3SteelClubParts",
+   "tags": "parts,clubSkill"
+  },
+  {
+   "name": "meleeWpnKnucklesT3SteelKnucklesParts",
+   "tags": "parts,knuckleSkill,craftingKnuckles"
+  },
+  {
+   "name": "meleeWpnSledgeT3SteelSledgehammerParts",
+   "tags": "parts,sledgeSkill"
+  },
+  {
+   "name": "meleeWpnSpearT3SteelSpearParts",
+   "tags": "parts,spearSkill"
+  }
+ ],
+ "null_tags": [],
+ "tag_freq": {
+  "blunt": 66,
+  "melee": 86,
+  "light": 69,
+  "perkFlurryOfFortitude": 48,
+  "grunting": 30,
+  "attFortitude": 1,
+  "perkBrawler": 1,
+  "toolAxe": 5,
+  "tool": 19,
+  "axe": 4,
+  "toolButcher": 9,
+  "medium": 11,
+  "longShaft": 20,
+  "perkTheHuntsman": 8,
+  "weapon": 21,
+  "chainsaw": 1,
+  "toolSaw": 1,
+  "motorTool": 2,
+  "heavy": 5,
+  "noMods": 4,
+  "hasCharges": 2,
+  "interruptible": 1,
+  "meleeToolFlashlight02": 1,
+  "attStrength": 1,
+  "perkMiner69r": 1,
+  "perkMotherLode": 1,
+  "admin": 2,
+  "pickaxe": 2,
+  "miningTool": 2,
+  "shovel": 4,
+  "tazas": 1,
+  "repairTool": 1,
+  "salvageTool": 3,
+  "canHaveCosmetic": 2,
+  "attPerception": 1,
+  "perkSalvageOperations": 1,
+  "heldTorch": 1,
+  "baton": 2,
+  "noStunEffect": 1,
+  "perkElectrocutioner": 2,
+  "energyWeapon": 1,
+  "meleeWpnBatonT2StunBaton": 1,
+  "blade": 4,
+  "knife": 3,
+  "perkDeepCuts": 4,
+  "machete": 1,
+  "club": 4,
+  "knuckles": 3,
+  "sledge": 3,
+  "polearm": 3,
+  "spear": 3
+ },
+ "final_tags": {
+  "meleeHandAnimalBear": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandAnimalBeeSwarm": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandAnimalCoyote": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandAnimalDireWolf": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandAnimalInsectSwarm": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandAnimalLittleBear": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandAnimalMountainLion": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandAnimalSnake": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandAnimalWolf": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandAnimalZombieBear": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandAnimalZombieDog": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandAnimalZombieVulture": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandAnimalZombieVultureRadiated": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandBossGrace": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandMaster": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandPlayer": "blunt,melee,grunting,light,perkFlurryOfFortitude,attFortitude,perkBrawler",
+  "meleeHandZombie01": "zombieHand",
+  "meleeHandZombie02": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombie02Feral": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieBalancingDummy": "zombieHand",
+  "meleeHandZombieBoar": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieBurning": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieBurningCharged": "zombieHand",
+  "meleeHandZombieBurningCrawler": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieBurningFeral": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieBurningInfernal": "zombieHand",
+  "meleeHandZombieCharged": "zombieHand",
+  "meleeHandZombieChuck": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieChuckCharged": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieChuckFeral": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieChuckInfernal": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieCop": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieCopFeral": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieCopRadiated": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieDemolition": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieFeral": "zombieHand",
+  "meleeHandZombieHazMat": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieHazMatFeral": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieInfernal": "zombieHand",
+  "meleeHandZombiePartyGirl": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombiePartyGirlFeral": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieRancher": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieRancherCharged": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieRancherFeral": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieRancherInfernal": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieShort": "zombieHand",
+  "meleeHandZombieShortFeral": "zombieHand",
+  "meleeHandZombieStrong": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieStrongFeral": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieTest": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieWorker": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandZombieWorkerFeral": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandzombieMutated": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandzombieMutatedCharged": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandzombieMutatedFeral": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandzombieMutatedInfernal": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeHandzombieMutatedRadiated": "blunt,melee,light,perkFlurryOfFortitude",
+  "meleeToolAllSteelParts": "parts,harvestingSkill,repairingSkill,salvagingSkill",
+  "meleeToolAxeT1IronFireaxe": "melee,toolAxe,tool,axe,toolButcher,grunting,medium,longShaft,perkTheHuntsman",
+  "meleeToolAxeT2SteelAxe": "melee,tool,axe,toolAxe,toolButcher,grunting,medium,longShaft,perkTheHuntsman",
+  "meleeToolAxeT3Chainsaw": "tool,melee,weapon,chainsaw,toolAxe,toolSaw,toolButcher,motorTool,heavy",
+  "meleeToolAxeT3ChainsawParts": "parts,harvestingSkill,repairingSkill,salvagingSkill",
+  "meleeToolBlockReplaceTool": "tool,noMods",
+  "meleeToolFlashlight02": "tool,melee,blunt,grunting,light,noMods,hasCharges,interruptible,meleeToolFlashlight02",
+  "meleeToolHammerOfGodAdmin": "melee,light,tool,attStrength,perkMiner69r,perkMotherLode,admin,noMods",
+  "meleeToolPaintTool": "tool,noMods",
+  "meleeToolPaintToolAdmin": "admin,noMods",
+  "meleeToolPickT1IronPickaxe": "melee,tool,pickaxe,grunting,medium,longShaft,miningTool",
+  "meleeToolPickT2SteelPickaxe": "melee,tool,pickaxe,grunting,medium,longShaft,miningTool",
+  "meleeToolPickT3Auger": "melee,tool,shovel,heavy,motorTool",
+  "meleeToolRepairT0StoneAxe": "melee,tool,axe,toolAxe,toolButcher,grunting,medium,longShaft,perkTheHuntsman",
+  "meleeToolRepairT0TazasStoneAxe": "melee,toolAxe,tool,axe,light,longShaft,tazas,perkTheHuntsman,toolButcher",
+  "meleeToolRepairT1ClawHammer": "melee,tool,repairTool,light",
+  "meleeToolRepairT3Nailgun": "tool,ranged,pistol,nailgun,repairTool,noMods",
+  "meleeToolSalvageT1Wrench": "tool,melee,blunt,light,salvageTool",
+  "meleeToolSalvageT2Ratchet": "tool,melee,blunt,light,salvageTool",
+  "meleeToolSalvageT3ImpactDriver": "tool,melee,blunt,light,salvageTool,canHaveCosmetic",
+  "meleeToolSalvageWrenchAdmin": "blunt,melee,grunting,light,tool,attPerception,perkSalvageOperations,admin,noMods",
+  "meleeToolShovelT0StoneShovel": "melee,tool,shovel,grunting,medium,longShaft",
+  "meleeToolShovelT1IronShovel": "melee,tool,shovel,grunting,medium,longShaft",
+  "meleeToolShovelT2SteelShovel": "melee,tool,shovel,grunting,medium,longShaft",
+  "meleeToolTorch": "tool,weapon,melee,blunt,heldTorch,noMods",
+  "meleeToolWireTool": "tool,noMods",
+  "meleeWpnBatonT0PipeBaton": "weapon,melee,blunt,baton,grunting,light,noStunEffect,perkElectrocutioner",
+  "meleeWpnBatonT2StunBaton": "weapon,melee,blunt,baton,grunting,light,perkElectrocutioner,energyWeapon,meleeWpnBatonT2StunBaton,hasCharges",
+  "meleeWpnBatonT2StunBatonParts": "parts,roboticsSkill",
+  "meleeWpnBladeT0BoneKnife": "weapon,melee,blade,knife,grunting,light,perkDeepCuts,perkTheHuntsman,toolButcher",
+  "meleeWpnBladeT1CandyKnife": "weapon,melee,blade,knife,grunting,light,perkDeepCuts,perkTheHuntsman,toolButcher",
+  "meleeWpnBladeT1HuntingKnife": "weapon,melee,blade,knife,grunting,light,perkDeepCuts,perkTheHuntsman,toolButcher,canHaveCosmetic",
+  "meleeWpnBladeT3Machete": "weapon,melee,blade,machete,grunting,light,longShaft,perkDeepCuts,perkTheHuntsman,toolButcher",
+  "meleeWpnBladeT3MacheteParts": "parts,bladeSkill",
+  "meleeWpnClubT0WoodenClub": "weapon,melee,blunt,club,grunting,light,longShaft",
+  "meleeWpnClubT1BaseballBat": "weapon,melee,blunt,club,grunting,light,longShaft",
+  "meleeWpnClubT1CandyClub": "weapon,melee,blunt,club,grunting,light,longShaft",
+  "meleeWpnClubT3SteelClub": "weapon,melee,blunt,club,grunting,light,longShaft",
+  "meleeWpnClubT3SteelClubParts": "parts,clubSkill",
+  "meleeWpnKnucklesT0LeatherKnuckles": "weapon,melee,blunt,knuckles,grunting,light",
+  "meleeWpnKnucklesT1IronKnuckles": "weapon,melee,blunt,knuckles,grunting,light",
+  "meleeWpnKnucklesT3SteelKnuckles": "weapon,melee,blunt,knuckles,grunting,light",
+  "meleeWpnKnucklesT3SteelKnucklesParts": "parts,knuckleSkill,craftingKnuckles",
+  "meleeWpnSledgeT0StoneSledgehammer": "weapon,melee,blunt,sledge,grunting,heavy,longShaft",
+  "meleeWpnSledgeT1IronSledgehammer": "weapon,melee,blunt,sledge,grunting,heavy,longShaft",
+  "meleeWpnSledgeT3SteelSledgehammer": "weapon,melee,blunt,sledge,grunting,heavy,longShaft",
+  "meleeWpnSledgeT3SteelSledgehammerParts": "parts,sledgeSkill",
+  "meleeWpnSpearT0StoneSpear": "weapon,melee,polearm,spear,grunting,medium,longShaft",
+  "meleeWpnSpearT1IronSpear": "weapon,melee,polearm,spear,grunting,medium,longShaft",
+  "meleeWpnSpearT3SteelSpear": "weapon,melee,polearm,spear,grunting,medium,longShaft",
+  "meleeWpnSpearT3SteelSpearParts": "parts,spearSkill"
+ }
+}

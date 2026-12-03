@@ -1,0 +1,9 @@
+xin_event_name_contract,ui_display,Message,,,Contract Day,,,,,,,,,,,,委托日,委託日
+xin_event_contract_name,buffs,Buff,,,Contract Day,,,,,,,,,,,,委托日,委託日
+xin_event_contract_desc,buffs,Buff,,,One commission after another until the day ends.,,,,,,,,,,,,完成一件立刻接下一件，直到当天结束,完成一件立刻接下一件，直到當天結束
+xin_event_contract_fmt,buffs,Buff,,,Contract {0},,,,,,,,,,,,委托 {0},委託 {0}
+xin_event_contract_toast,ui_display,Message,,,Contract day begins - finish one then get the next.,,,,,,,,,,,,委托日开始了——做完一件立刻接下一件，直到今天结束,委託日開始了——做完一件立刻接下一件，直到今天結束
+xin_event_contract_task,ui_display,Message,,,New commission {0},,,,,,,,,,,,新委托：{0},新委託：{0}
+xin_event_contract_done,ui_display,Message,,,Commission done {0} (#{1}) reward granted,,,,,,,,,,,,委托完成：{0}（第 {1} 件，奖励已发放）,委託完成：{0}（第 {1} 件，獎勵已發放）
+xin_event_contract_alldone,ui_display,Message,,,All commissions done ({0}),,,,,,,,,,,,今日委托全部完成（{0} 件）,今日委託全部完成（{0} 件）
+xin_event_contract_end,ui_display,Message,,,Contract day over - {0} done,,,,,,,,,,,,委托日结束，今天共完成 {0} 件委托,委託日結束，今天共完成 {0} 件委託
